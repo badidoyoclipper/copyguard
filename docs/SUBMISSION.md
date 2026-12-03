@@ -1,4 +1,4 @@
-# CopyGuard — submission draft (ready to paste; links filled at Day 5–6)
+# CopyGuard — submission draft (GitHub + demo filled 3 Dec; video Day 6)
 
 **Project name:** CopyGuard
 **Tagline:** Before you copy a perps leader, measure how crowded they already are.
@@ -37,6 +37,6 @@ leader watchlist, static dashboard, Telegram alert format.
 used as the validation anchor and research basis.
 
 **Links (fill in):**
-- GitHub: <repo URL — Day 5>
-- Live demo: <dashboard URL — Day 5>
+- GitHub: https://github.com/badidoyoclipper/copyguard
+- Live demo: https://badidoyoclipper.github.io/copyguard/dashboard/
 - Video: <demo video URL — Day 6>

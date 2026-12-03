@@ -91,3 +91,5 @@
 2026-12-04 03:03:18 WIB — fills stored: 16566 (+299 new) | resolved this run: 135 | fills with wallet: 3830 | wallets: 44
 2026-12-04 03:15:32 WIB — fills stored: 16820 (+254 new) | resolved this run: 115 | fills with wallet: 3960 | wallets: 44
 2026-12-04 03:32:02 WIB | fills stored: 17056 (+236 new) | resolved this run: 109 | fills with wallet: 4092 | wallets: 45
+2026-12-04 03:44 WIB - fills stored: 17260 (+204 new) | resolved this run: 98 | fills with wallet: 4209 | wallets: 46 | dashboard rebuilt, commit 9929f29 pushed
+2026-12-03 20:59 WIB | fills stored: 17448 (+188 new) | resolved this run: 95 | fills with wallet: 4322 | wallets: 46

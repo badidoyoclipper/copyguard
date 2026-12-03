@@ -1,6 +1,6 @@
 {
   "anchors_examined": 45,
-  "newly_resolved": 0,
+  "newly_resolved": 7,
   "suspects_min2": [
     {
       "wallet": "kkUbnzG1DZxyEHZ9uwMgcZAL1PC7R4xKCEyBjBX7JNX",
@@ -17,25 +17,25 @@
           "anchor_notional": 202018.65
         },
         {
-          "anchor_wallet": "2tDGjwwYxcXq68MfAR374UNUyMbG4hGfy14EhMuwGEJR",
-          "symbol": "SOL",
-          "anchor_notional": 29414.36
-        },
-        {
           "anchor_wallet": "CUJAyyFJrngLFHRcrqihND21gVNj926XDaJskT47T1e3",
           "symbol": "SOL",
           "anchor_notional": 11986.84
         },
         {
-          "anchor_wallet": "1imt7zeK3mE17dvdfztuEDhfoCUwnK8RVcjRzxnXLba",
-          "symbol": "BTC",
-          "anchor_notional": 15077.97
+          "anchor_wallet": "2tDGjwwYxcXq68MfAR374UNUyMbG4hGfy14EhMuwGEJR",
+          "symbol": "SOL",
+          "anchor_notional": 29414.36
+        },
+        {
+          "anchor_wallet": "2W6mQxdcRyj9xWBqHPXvSb5PFpPT3z6YcZD7ZJPi2yxj",
+          "symbol": "ETH",
+          "anchor_notional": 7872.0
         }
       ]
     },
     {
       "wallet": "BP7sV1VFnbPMPyJX1tZNbXHbZkyLNFEaBWJhyMvkbxKz",
-      "fast_events": 2,
+      "fast_events": 3,
       "events": [
         {
           "anchor_wallet": "9RGvZQUiGScdDsvTGHdydvc14gjdqK7KWgCepJHnxSBL",
@@ -46,28 +46,17 @@
           "anchor_wallet": "9RSa7rTvFob5Hidd6EMQ5G5PeAEX9B1R5uE2uyTwPmn2",
           "symbol": "BTC",
           "anchor_notional": 27579.52
-        }
-      ]
-    },
-    {
-      "wallet": "2tDGjwwYxcXq68MfAR374UNUyMbG4hGfy14EhMuwGEJR",
-      "fast_events": 2,
-      "events": [
-        {
-          "anchor_wallet": "kkUbnzG1DZxyEHZ9uwMgcZAL1PC7R4xKCEyBjBX7JNX",
-          "symbol": "SOL",
-          "anchor_notional": 134309.84
         },
         {
-          "anchor_wallet": "1imt7zeK3mE17dvdfztuEDhfoCUwnK8RVcjRzxnXLba",
-          "symbol": "SOL",
-          "anchor_notional": 60034.24
+          "anchor_wallet": "2W6mQxdcRyj9xWBqHPXvSb5PFpPT3z6YcZD7ZJPi2yxj",
+          "symbol": "ETH",
+          "anchor_notional": 7872.0
         }
       ]
     },
     {
       "wallet": "9RGvZQUiGScdDsvTGHdydvc14gjdqK7KWgCepJHnxSBL",
-      "fast_events": 2,
+      "fast_events": 3,
       "events": [
         {
           "anchor_wallet": "BP7sV1VFnbPMPyJX1tZNbXHbZkyLNFEaBWJhyMvkbxKz",
@@ -78,6 +67,59 @@
           "anchor_wallet": "DcZ7qnYyKyLx9jhgfidSpWW1aibFboerFBhKHcvxYjZp",
           "symbol": "BTC",
           "anchor_notional": 80836.45
+        },
+        {
+          "anchor_wallet": "2W6mQxdcRyj9xWBqHPXvSb5PFpPT3z6YcZD7ZJPi2yxj",
+          "symbol": "SOL",
+          "anchor_notional": 7006.94
+        }
+      ]
+    },
+    {
+      "wallet": "BJsbrDPdpxvzP35TYJ7gmrcumqxVSqwDeEb4Gg3aV4Ax",
+      "fast_events": 2,
+      "events": [
+        {
+          "anchor_wallet": "H9xURRqqPLc7QNaRZPC4onpKbUdpXexEPcxkCQxFsYr7",
+          "symbol": "BTC",
+          "anchor_notional": 199241.8
+        },
+        {
+          "anchor_wallet": "2W6mQxdcRyj9xWBqHPXvSb5PFpPT3z6YcZD7ZJPi2yxj",
+          "symbol": "ETH",
+          "anchor_notional": 7872.0
+        }
+      ]
+    },
+    {
+      "wallet": "1imt7zeK3mE17dvdfztuEDhfoCUwnK8RVcjRzxnXLba",
+      "fast_events": 2,
+      "events": [
+        {
+          "anchor_wallet": "J7cQBzPGC68ePJj2NCS6uQdg5t9yLmQp4zvNmsCZNbrH",
+          "symbol": "SOL",
+          "anchor_notional": 7002.05
+        },
+        {
+          "anchor_wallet": "2W6mQxdcRyj9xWBqHPXvSb5PFpPT3z6YcZD7ZJPi2yxj",
+          "symbol": "SOL",
+          "anchor_notional": 7007.3
+        }
+      ]
+    },
+    {
+      "wallet": "9RSa7rTvFob5Hidd6EMQ5G5PeAEX9B1R5uE2uyTwPmn2",
+      "fast_events": 2,
+      "events": [
+        {
+          "anchor_wallet": "CUJAyyFJrngLFHRcrqihND21gVNj926XDaJskT47T1e3",
+          "symbol": "ETH",
+          "anchor_notional": 12005.17
+        },
+        {
+          "anchor_wallet": "2W6mQxdcRyj9xWBqHPXvSb5PFpPT3z6YcZD7ZJPi2yxj",
+          "symbol": "SOL",
+          "anchor_notional": 7007.3
         }
       ]
     },
@@ -130,19 +172,61 @@
           "anchor_notional": 202018.65
         },
         {
-          "anchor_wallet": "2tDGjwwYxcXq68MfAR374UNUyMbG4hGfy14EhMuwGEJR",
-          "symbol": "SOL",
-          "anchor_notional": 29414.36
-        },
-        {
           "anchor_wallet": "CUJAyyFJrngLFHRcrqihND21gVNj926XDaJskT47T1e3",
           "symbol": "SOL",
           "anchor_notional": 11986.84
         },
         {
-          "anchor_wallet": "1imt7zeK3mE17dvdfztuEDhfoCUwnK8RVcjRzxnXLba",
+          "anchor_wallet": "2tDGjwwYxcXq68MfAR374UNUyMbG4hGfy14EhMuwGEJR",
+          "symbol": "SOL",
+          "anchor_notional": 29414.36
+        },
+        {
+          "anchor_wallet": "2W6mQxdcRyj9xWBqHPXvSb5PFpPT3z6YcZD7ZJPi2yxj",
+          "symbol": "ETH",
+          "anchor_notional": 7872.0
+        }
+      ]
+    },
+    {
+      "wallet": "BP7sV1VFnbPMPyJX1tZNbXHbZkyLNFEaBWJhyMvkbxKz",
+      "fast_events": 3,
+      "events": [
+        {
+          "anchor_wallet": "9RGvZQUiGScdDsvTGHdydvc14gjdqK7KWgCepJHnxSBL",
+          "symbol": "SOL",
+          "anchor_notional": 128255.72
+        },
+        {
+          "anchor_wallet": "9RSa7rTvFob5Hidd6EMQ5G5PeAEX9B1R5uE2uyTwPmn2",
           "symbol": "BTC",
-          "anchor_notional": 15077.97
+          "anchor_notional": 27579.52
+        },
+        {
+          "anchor_wallet": "2W6mQxdcRyj9xWBqHPXvSb5PFpPT3z6YcZD7ZJPi2yxj",
+          "symbol": "ETH",
+          "anchor_notional": 7872.0
+        }
+      ]
+    },
+    {
+      "wallet": "9RGvZQUiGScdDsvTGHdydvc14gjdqK7KWgCepJHnxSBL",
+      "fast_events": 3,
+      "events": [
+        {
+          "anchor_wallet": "BP7sV1VFnbPMPyJX1tZNbXHbZkyLNFEaBWJhyMvkbxKz",
+          "symbol": "BTC",
+          "anchor_notional": 130647.63
+        },
+        {
+          "anchor_wallet": "DcZ7qnYyKyLx9jhgfidSpWW1aibFboerFBhKHcvxYjZp",
+          "symbol": "BTC",
+          "anchor_notional": 80836.45
+        },
+        {
+          "anchor_wallet": "2W6mQxdcRyj9xWBqHPXvSb5PFpPT3z6YcZD7ZJPi2yxj",
+          "symbol": "SOL",
+          "anchor_notional": 7006.94
         }
       ]
     }

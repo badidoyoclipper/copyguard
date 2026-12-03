@@ -38,8 +38,38 @@ def resolve_one(sig, cache, ep_offset=0):
         time.sleep(0.4)
     return cache.get(sig)
 
+HELIUS_HELPER = os.path.expanduser(
+    "~/workspace/custom-connectors/custom.helius/bin/helius_resolve.py")
+
+def _helius_batch(sigs):
+    """Batch-resolve via Helius (key lives in the vault, never here)."""
+    out = {}
+    for i in range(0, len(sigs), 50):
+        chunk = sigs[i:i + 50]
+        try:
+            r = subprocess.run(["python3", HELIUS_HELPER] + chunk,
+                               capture_output=True, text=True, timeout=90)
+            out.update(json.loads(r.stdout))
+        except Exception:
+            pass
+    return out
+
 def resolve_many(fills, cache, limit=20):
     """fills sorted by caller priority; returns count newly resolved."""
+    if os.environ.get("CG_USE_HELIUS") == "1":
+        todo = [f for f in fills[:limit] if not cache.get(f["id"])]
+        if todo:
+            res = _helius_batch([f["id"] for f in todo])
+            n = 0
+            for f in todo:
+                w = res.get(f["id"])
+                if w:
+                    cache[f["id"]] = w
+                    f["wallet"] = w
+                    n += 1
+            if n:
+                return n
+        # fall through to public endpoints for anything Helius missed
     n = 0
     for i, f in enumerate(fills[:limit]):
         before = cache.get(f["id"])

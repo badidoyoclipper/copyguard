@@ -1,0 +1,52 @@
+#!/usr/bin/env python3
+"""Wallet resolver v2: curl-based (proxy-safe), endpoint rotation, largest-first.
+Fee-payer = accountKeys[0] of the fill transaction. Cached on disk."""
+import json, os, subprocess, time
+
+ENDPOINTS = ["https://api.mainnet-beta.solana.com",
+             "https://solana-rpc.publicnode.com",
+             "https://rpc.ankr.com/solana"]
+CACHE_PATH = os.path.join(os.path.dirname(__file__), "..", "data", "wallet_cache.json")
+
+def load_cache():
+    try: return json.load(open(CACHE_PATH))
+    except Exception: return {}
+
+def save_cache(c): json.dump(c, open(CACHE_PATH, "w"), indent=1)
+
+def resolve_one(sig, cache, ep_offset=0):
+    if sig in cache and cache[sig]:
+        return cache[sig]
+    payload = json.dumps({"jsonrpc": "2.0", "id": 1, "method": "getTransaction",
+                          "params": [sig, {"encoding": "jsonParsed",
+                                           "maxSupportedTransactionVersion": 0}]})
+    for i in range(len(ENDPOINTS)):
+        ep = ENDPOINTS[(ep_offset + i) % len(ENDPOINTS)]
+        try:
+            out = subprocess.run(["curl", "-s", "-m", "25", "-X", "POST", ep,
+                                  "-H", "Content-Type: application/json", "-d", payload],
+                                 capture_output=True, text=True, timeout=40)
+            d = json.loads(out.stdout)
+            keys = (d.get("result") or {}).get("transaction", {}).get("message", {}).get("accountKeys", [])
+            if keys:
+                k = keys[0]
+                w = k.get("pubkey") if isinstance(k, dict) else k
+                cache[sig] = w
+                return w
+        except Exception:
+            pass
+        time.sleep(0.4)
+    return cache.get(sig)
+
+def resolve_many(fills, cache, limit=20):
+    """fills sorted by caller priority; returns count newly resolved."""
+    n = 0
+    for i, f in enumerate(fills[:limit]):
+        before = cache.get(f["id"])
+        w = resolve_one(f["id"], cache, ep_offset=i)
+        if w and not before:
+            n += 1
+        if w:
+            f["wallet"] = w
+        time.sleep(0.25)
+    return n

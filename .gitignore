@@ -1,0 +1,4 @@
+data/fills_store.json
+data/wallet_cache.json
+__pycache__/
+*.pyc

@@ -75,4 +75,4 @@
 2026-12-03 22:58 WIB | fills stored: 13114 (+192 new) | resolved this run: 6 | fills with wallet: 617 | wallets: 30
 2026-12-03 23:15 WIB — fills stored: 13498 (+75 new) | resolved this run: 1 | fills with wallet: 646 | wallets: 33
 2026-12-03 23:30:19 WIB — fills stored: 13646 (+177 new) | resolved this run: 2 | fills with wallet: 652 | wallets: 33
-2026-12-03 16:45:28 UTC — fills stored: 13800 (+154 new) | resolved this run: 3 | fills with wallet: 658 | wallets: 33
+2026-12-03 23:45:28 WIB — fills stored: 13800 (+154 new) | resolved this run: 3 | fills with wallet: 658 | wallets: 33

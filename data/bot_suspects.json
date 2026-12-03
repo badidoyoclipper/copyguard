@@ -1,6 +1,6 @@
 {
   "anchors_examined": 45,
-  "newly_resolved": 1,
+  "newly_resolved": 0,
   "suspects_min2": [
     {
       "wallet": "kkUbnzG1DZxyEHZ9uwMgcZAL1PC7R4xKCEyBjBX7JNX",
@@ -51,7 +51,7 @@
       ]
     },
     {
-      "wallet": "C2ceeUATMvWK5cwmqQcMvzjxzomHVm97SwZCmPMdAAB9",
+      "wallet": "9RSa7rTvFob5Hidd6EMQ5G5PeAEX9B1R5uE2uyTwPmn2",
       "fast_events": 2,
       "events": [
         {
@@ -67,7 +67,7 @@
       ]
     },
     {
-      "wallet": "9RSa7rTvFob5Hidd6EMQ5G5PeAEX9B1R5uE2uyTwPmn2",
+      "wallet": "C2ceeUATMvWK5cwmqQcMvzjxzomHVm97SwZCmPMdAAB9",
       "fast_events": 2,
       "events": [
         {

@@ -20,14 +20,12 @@ by_sym = {}
 for f in fills: by_sym.setdefault(f["symbol"], []).append(f)
 
 anchors = []
-seen_wallet_sym = set()
-for w in stats["wallets"][:12]:
-    bf = w["biggest_fill"]
-    k = (w["wallet"], bf["symbol"])
-    if k in seen_wallet_sym: continue
-    seen_wallet_sym.add(k)
-    cand = [f for f in by_sym.get(bf["symbol"], []) if f.get("wallet") == w["wallet"]]
-    if cand: anchors.append(max(cand, key=lambda x: x["notional"]))
+seen_fill = set()
+for w in stats["wallets"][:15]:
+    cand = [f for f in fills if f.get("wallet") == w["wallet"]]
+    for a in sorted(cand, key=lambda x: -x["notional"])[:3]:
+        if a["id"] not in seen_fill:
+            seen_fill.add(a["id"]); anchors.append(a)
 
 events_fast_fills = []
 for a in anchors:
@@ -50,7 +48,7 @@ json.dump(store, open(os.path.join(BASE, "data", "fills_store.json"), "w"))
 from collections import Counter
 c = Counter(); detail = {}
 for a, fast in events_fast_fills:
-    ws = {f["wallet"] for f in fast if f.get("wallet")}
+    ws = {f["wallet"] for f in fast if f.get("wallet") and f["wallet"] != a.get("wallet")}
     for w in ws:
         c[w] += 1
         detail.setdefault(w, []).append({"anchor_wallet": a.get("wallet"), "symbol": a["symbol"],

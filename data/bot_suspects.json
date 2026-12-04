@@ -45,27 +45,6 @@
       ]
     },
     {
-      "wallet": "9RGvZQUiGScdDsvTGHdydvc14gjdqK7KWgCepJHnxSBL",
-      "fast_events": 3,
-      "events": [
-        {
-          "anchor_wallet": "BP7sV1VFnbPMPyJX1tZNbXHbZkyLNFEaBWJhyMvkbxKz",
-          "symbol": "BTC",
-          "anchor_notional": 130647.63
-        },
-        {
-          "anchor_wallet": "DcZ7qnYyKyLx9jhgfidSpWW1aibFboerFBhKHcvxYjZp",
-          "symbol": "BTC",
-          "anchor_notional": 80836.45
-        },
-        {
-          "anchor_wallet": "2W6mQxdcRyj9xWBqHPXvSb5PFpPT3z6YcZD7ZJPi2yxj",
-          "symbol": "SOL",
-          "anchor_notional": 34859.29
-        }
-      ]
-    },
-    {
       "wallet": "BdHBxJjFrR8Ra6wQfp3P5VyinXm7u2EcJ1CRwtN38BBA",
       "fast_events": 3,
       "events": [
@@ -87,18 +66,23 @@
       ]
     },
     {
-      "wallet": "2W6mQxdcRyj9xWBqHPXvSb5PFpPT3z6YcZD7ZJPi2yxj",
-      "fast_events": 2,
+      "wallet": "9RGvZQUiGScdDsvTGHdydvc14gjdqK7KWgCepJHnxSBL",
+      "fast_events": 3,
       "events": [
         {
-          "anchor_wallet": "CUJAyyFJrngLFHRcrqihND21gVNj926XDaJskT47T1e3",
-          "symbol": "SOL",
-          "anchor_notional": 74584.04
+          "anchor_wallet": "BP7sV1VFnbPMPyJX1tZNbXHbZkyLNFEaBWJhyMvkbxKz",
+          "symbol": "BTC",
+          "anchor_notional": 130647.63
         },
         {
-          "anchor_wallet": "CUJAyyFJrngLFHRcrqihND21gVNj926XDaJskT47T1e3",
-          "symbol": "ETH",
-          "anchor_notional": 12009.61
+          "anchor_wallet": "DcZ7qnYyKyLx9jhgfidSpWW1aibFboerFBhKHcvxYjZp",
+          "symbol": "BTC",
+          "anchor_notional": 80836.45
+        },
+        {
+          "anchor_wallet": "2W6mQxdcRyj9xWBqHPXvSb5PFpPT3z6YcZD7ZJPi2yxj",
+          "symbol": "SOL",
+          "anchor_notional": 34859.29
         }
       ]
     },
@@ -115,6 +99,22 @@
           "anchor_wallet": "CUJAyyFJrngLFHRcrqihND21gVNj926XDaJskT47T1e3",
           "symbol": "ETH",
           "anchor_notional": 12005.17
+        }
+      ]
+    },
+    {
+      "wallet": "2W6mQxdcRyj9xWBqHPXvSb5PFpPT3z6YcZD7ZJPi2yxj",
+      "fast_events": 2,
+      "events": [
+        {
+          "anchor_wallet": "CUJAyyFJrngLFHRcrqihND21gVNj926XDaJskT47T1e3",
+          "symbol": "SOL",
+          "anchor_notional": 74584.04
+        },
+        {
+          "anchor_wallet": "CUJAyyFJrngLFHRcrqihND21gVNj926XDaJskT47T1e3",
+          "symbol": "ETH",
+          "anchor_notional": 12009.61
         }
       ]
     },
@@ -195,27 +195,6 @@
       ]
     },
     {
-      "wallet": "9RGvZQUiGScdDsvTGHdydvc14gjdqK7KWgCepJHnxSBL",
-      "fast_events": 3,
-      "events": [
-        {
-          "anchor_wallet": "BP7sV1VFnbPMPyJX1tZNbXHbZkyLNFEaBWJhyMvkbxKz",
-          "symbol": "BTC",
-          "anchor_notional": 130647.63
-        },
-        {
-          "anchor_wallet": "DcZ7qnYyKyLx9jhgfidSpWW1aibFboerFBhKHcvxYjZp",
-          "symbol": "BTC",
-          "anchor_notional": 80836.45
-        },
-        {
-          "anchor_wallet": "2W6mQxdcRyj9xWBqHPXvSb5PFpPT3z6YcZD7ZJPi2yxj",
-          "symbol": "SOL",
-          "anchor_notional": 34859.29
-        }
-      ]
-    },
-    {
       "wallet": "BdHBxJjFrR8Ra6wQfp3P5VyinXm7u2EcJ1CRwtN38BBA",
       "fast_events": 3,
       "events": [
@@ -233,6 +212,27 @@
           "anchor_wallet": "2W6mQxdcRyj9xWBqHPXvSb5PFpPT3z6YcZD7ZJPi2yxj",
           "symbol": "SOL",
           "anchor_notional": 21031.34
+        }
+      ]
+    },
+    {
+      "wallet": "9RGvZQUiGScdDsvTGHdydvc14gjdqK7KWgCepJHnxSBL",
+      "fast_events": 3,
+      "events": [
+        {
+          "anchor_wallet": "BP7sV1VFnbPMPyJX1tZNbXHbZkyLNFEaBWJhyMvkbxKz",
+          "symbol": "BTC",
+          "anchor_notional": 130647.63
+        },
+        {
+          "anchor_wallet": "DcZ7qnYyKyLx9jhgfidSpWW1aibFboerFBhKHcvxYjZp",
+          "symbol": "BTC",
+          "anchor_notional": 80836.45
+        },
+        {
+          "anchor_wallet": "2W6mQxdcRyj9xWBqHPXvSb5PFpPT3z6YcZD7ZJPi2yxj",
+          "symbol": "SOL",
+          "anchor_notional": 34859.29
         }
       ]
     }

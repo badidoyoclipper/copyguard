@@ -24,22 +24,6 @@
       ]
     },
     {
-      "wallet": "2tDGjwwYxcXq68MfAR374UNUyMbG4hGfy14EhMuwGEJR",
-      "fast_events": 2,
-      "events": [
-        {
-          "anchor_wallet": "9RGvZQUiGScdDsvTGHdydvc14gjdqK7KWgCepJHnxSBL",
-          "symbol": "BTC",
-          "anchor_notional": 111959.17
-        },
-        {
-          "anchor_wallet": "kkUbnzG1DZxyEHZ9uwMgcZAL1PC7R4xKCEyBjBX7JNX",
-          "symbol": "SOL",
-          "anchor_notional": 134309.84
-        }
-      ]
-    },
-    {
       "wallet": "9RGvZQUiGScdDsvTGHdydvc14gjdqK7KWgCepJHnxSBL",
       "fast_events": 2,
       "events": [

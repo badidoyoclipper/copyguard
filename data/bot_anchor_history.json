@@ -1,0 +1,350 @@
+{
+ "5YGJetHksR3ju9czbzkPeDJTLmEAFtS5ZCwZtvUwJYdRvmCq1DTW1vmyVTwMePUMH8fg5oN58cj6d8vq1cXtswq9": {
+  "anchor_wallet": "H9xURRqqPLc7QNaRZPC4onpKbUdpXexEPcxkCQxFsYr7",
+  "symbol": "BTC",
+  "ts": 1796314117.0,
+  "notional": 819774.1,
+  "fast_wallets": [
+   "kkUbnzG1DZxyEHZ9uwMgcZAL1PC7R4xKCEyBjBX7JNX"
+  ]
+ },
+ "32PiUQesV1Y7kEHEfCUdSAd2QG5iRryf4KUtHU2GZQ4Xy8Npz6tL9ZV9c7CUip5FdhUCEMj5G3kVUnaq1WNAizp5": {
+  "anchor_wallet": "H9xURRqqPLc7QNaRZPC4onpKbUdpXexEPcxkCQxFsYr7",
+  "symbol": "ETH",
+  "ts": 1796313850.0,
+  "notional": 655197.86,
+  "fast_wallets": []
+ },
+ "WGYrfa9WECy7fYHhgro2jFtNLsPLKMQZ27aoAyUKsU5mz4y3xfcZkQ6CotjUKRq6rRF5rSLp7RWnAukBfzmRJ5Q": {
+  "anchor_wallet": "H9xURRqqPLc7QNaRZPC4onpKbUdpXexEPcxkCQxFsYr7",
+  "symbol": "BTC",
+  "ts": 1796336181.0,
+  "notional": 549804.82,
+  "fast_wallets": []
+ },
+ "2JdDCmEmtPkADrptHBpN92299KZdpLwUgq6xYgASQPnyTvtGAAUQtBu7xQdUTuCH9HejiaxyJ2ZgcHn8Dwinxi8n": {
+  "anchor_wallet": "HjWoAyZGTbPZz8NfdnB3dvYT8GACiPeVXt2nEb27Zj1e",
+  "symbol": "SOL",
+  "ts": 1796321481.0,
+  "notional": 666810.36,
+  "fast_wallets": [
+   "1imt7zeK3mE17dvdfztuEDhfoCUwnK8RVcjRzxnXLba"
+  ]
+ },
+ "4L86XYjX2Htv9mYjp2dcVnudEtJ72VrVRzM1Xy1D656T8Ctd7Lyptic5dHosnTDmGJo3bpngos3dkFRAFMTpVfYX": {
+  "anchor_wallet": "HjWoAyZGTbPZz8NfdnB3dvYT8GACiPeVXt2nEb27Zj1e",
+  "symbol": "BTC",
+  "ts": 1796329114.0,
+  "notional": 372092.96,
+  "fast_wallets": []
+ },
+ "4RdpxvyB1QXqcPJ9gNYam4XM9Bzazq2hyMKzFLX9oodKt9Doz5wZr8gr8q69MkBamUt9H63XY7Y3yd48mWwGdD8z": {
+  "anchor_wallet": "HjWoAyZGTbPZz8NfdnB3dvYT8GACiPeVXt2nEb27Zj1e",
+  "symbol": "SOL",
+  "ts": 1796333853.0,
+  "notional": 363914.75,
+  "fast_wallets": []
+ },
+ "hDvokA7uoSz1jQsdv7dZkgLeSvLMvXsxEbmMKh9HZBoaVizVm239Jzd6yLVdu18oLw1DmCsVDFE5QMSWMe4qcX6": {
+  "anchor_wallet": "9RGvZQUiGScdDsvTGHdydvc14gjdqK7KWgCepJHnxSBL",
+  "symbol": "SOL",
+  "ts": 1796333073.0,
+  "notional": 1127451.93,
+  "fast_wallets": []
+ },
+ "4dXU9xdLHyQbVDUGtzSrsJnD1jeZYMsZorcTXFNWxX5BikLpj9Ewv2qYyGjpLsjUkaQ1vq6e3rGBSYRqLfyjmv5d": {
+  "anchor_wallet": "9RGvZQUiGScdDsvTGHdydvc14gjdqK7KWgCepJHnxSBL",
+  "symbol": "BTC",
+  "ts": 1796342367.0,
+  "notional": 153886.36,
+  "fast_wallets": []
+ },
+ "2ubAcAQs4rNLatQJFxMGs1P3o1wyNadSkiUWt7vDM9CX3EwvJ7BQZPPaJXRKH4SQMAgMadHsjGxpxJK6vEJQ8LoB": {
+  "anchor_wallet": "9RGvZQUiGScdDsvTGHdydvc14gjdqK7KWgCepJHnxSBL",
+  "symbol": "SOL",
+  "ts": 1796276441.0,
+  "notional": 128255.72,
+  "fast_wallets": [
+   "BP7sV1VFnbPMPyJX1tZNbXHbZkyLNFEaBWJhyMvkbxKz"
+  ]
+ },
+ "3L6njwYLNYXG9LVbVoQJzjMeXkLAcMjNktD73v9M6GQmY9k6RtVsFbswKPnTApFUgYVbjMPnWrSqrPhoDGvDg6MU": {
+  "anchor_wallet": "ExU9ZfbiX1Ma5nGy6adMipAV1pZ5TRuCypoP3LmyFdHn",
+  "symbol": "SOL",
+  "ts": 1796311128.0,
+  "notional": 755141.95,
+  "fast_wallets": []
+ },
+ "3MpV9p9CWVqriMpDHUsb7uJ5kkFS576DdQhamNjXbuQZnBPy7UAfNu67PBQPwU67PUJ624g1Q5c3BhuhjJs3Y6Hx": {
+  "anchor_wallet": "ExU9ZfbiX1Ma5nGy6adMipAV1pZ5TRuCypoP3LmyFdHn",
+  "symbol": "SOL",
+  "ts": 1796314007.0,
+  "notional": 430022.02,
+  "fast_wallets": []
+ },
+ "3MirLGt1gioHGcsmujyRizPNNWTBXfJqyPK4AhaNRHm56kKjQX7LWPBh3iMGe5CD1zyc43AtLo1WWqtF8XpmVoA7": {
+  "anchor_wallet": "ExU9ZfbiX1Ma5nGy6adMipAV1pZ5TRuCypoP3LmyFdHn",
+  "symbol": "SOL",
+  "ts": 1796312666.0,
+  "notional": 255073.33,
+  "fast_wallets": []
+ },
+ "59kCFSp8HU1FCiUNS1JG9P8bCD7fuhBFcJUeEfXDzoKvdDKuXzK1NKFDPqXvCeoVyZBDBpF4gWj83S5CRSg4t4Y": {
+  "anchor_wallet": "kkUbnzG1DZxyEHZ9uwMgcZAL1PC7R4xKCEyBjBX7JNX",
+  "symbol": "SOL",
+  "ts": 1796303254.0,
+  "notional": 134309.84,
+  "fast_wallets": [
+   "2tDGjwwYxcXq68MfAR374UNUyMbG4hGfy14EhMuwGEJR"
+  ]
+ },
+ "5h12eNsUfUuXewmS8gKBMaeCFPVyNdWDMAAQhBgHroYvht2YTXqwwsurmPKH75HqFnSbYUUDvjFeeh3Sp7B1GceT": {
+  "anchor_wallet": "kkUbnzG1DZxyEHZ9uwMgcZAL1PC7R4xKCEyBjBX7JNX",
+  "symbol": "BTC",
+  "ts": 1796312884.0,
+  "notional": 94389.47,
+  "fast_wallets": []
+ },
+ "LYG6bxktvw9svsrJmqHXudCzzNrgjYavyWPaVvYLx5ZRst2SE4G74fRA5QXRV8P8yFPCeFHoMqcQn21eHZnSENx": {
+  "anchor_wallet": "kkUbnzG1DZxyEHZ9uwMgcZAL1PC7R4xKCEyBjBX7JNX",
+  "symbol": "BTC",
+  "ts": 1796355013.0,
+  "notional": 68482.85,
+  "fast_wallets": []
+ },
+ "2kn6pgzoQggygt8mdErD6LKZUpWgoeVijdV43jj4Tnc5D2EBbaeKv7s2Wn9kT9rP9PDkvmU71DA1E57k6KdGyHML": {
+  "anchor_wallet": "G6sVaq9WCx49WtTS6Gei5EAXNGHqtE4Ejd3iwCfv556i",
+  "symbol": "BTC",
+  "ts": 1796334426.0,
+  "notional": 384728.01,
+  "fast_wallets": []
+ },
+ "4656LjzRwU882wgqv9SoNZNEtwayAct1ahLCjNoh7PGScr1VUF3REW3tGo7KsBge6DJto7PzUS6tCrKY2CKkuXx5": {
+  "anchor_wallet": "G6sVaq9WCx49WtTS6Gei5EAXNGHqtE4Ejd3iwCfv556i",
+  "symbol": "BTC",
+  "ts": 1796291802.0,
+  "notional": 261915.11,
+  "fast_wallets": []
+ },
+ "3dnvDGiPBy6ZpceZUAr6zJz5AiQWwWuvs2Z7E6176pxycqgVWszoZNubrKs6S8FJ1JqLYy8a75jic6UupRJiBtMR": {
+  "anchor_wallet": "G6sVaq9WCx49WtTS6Gei5EAXNGHqtE4Ejd3iwCfv556i",
+  "symbol": "BTC",
+  "ts": 1796290837.0,
+  "notional": 78219.24,
+  "fast_wallets": [
+   "ExU9ZfbiX1Ma5nGy6adMipAV1pZ5TRuCypoP3LmyFdHn",
+   "HjWoAyZGTbPZz8NfdnB3dvYT8GACiPeVXt2nEb27Zj1e"
+  ]
+ },
+ "5thqTFbRGKPasHBELd5Ujc68XfaYf9ir8yMTy4BpXEcSCt3tSW23zSgZPMq9JzXgqKPnxEkUrkqo4Xbp8Mfs5sXr": {
+  "anchor_wallet": "FuWL4WbMMA9Einm1tRLcmqKysEYShuL8VjfDvWM6M2bP",
+  "symbol": "SOL",
+  "ts": 1796312893.0,
+  "notional": 254982.64,
+  "fast_wallets": []
+ },
+ "4CN14Ap9sQQfwTaD4di1CuBpSykLZncFLxUvuL5cCYTJ2n5gxTq9dtZgK3Qj3XDdYY9Eg6hvsdBCiiYFVLVp2FpH": {
+  "anchor_wallet": "FuWL4WbMMA9Einm1tRLcmqKysEYShuL8VjfDvWM6M2bP",
+  "symbol": "SOL",
+  "ts": 1796316237.0,
+  "notional": 200494.55,
+  "fast_wallets": []
+ },
+ "4FR5PZdiKt783FuDFKQ5ddMBizEo5HAor5gkb4PBMjDuJFMSg9WVhkfuEGiQMofuz7oyuKS91uK4umYQ4VFGfAfC": {
+  "anchor_wallet": "FuWL4WbMMA9Einm1tRLcmqKysEYShuL8VjfDvWM6M2bP",
+  "symbol": "BTC",
+  "ts": 1796303829.0,
+  "notional": 139620.16,
+  "fast_wallets": []
+ },
+ "4h9MAJQCarCKvnyBoRSdFi8AjCrMWNjDyVBNDa7n9K33grpjL2meELYSoRKPQbbjPJub1xuPgpBcUY94UtZjemYk": {
+  "anchor_wallet": "CUJAyyFJrngLFHRcrqihND21gVNj926XDaJskT47T1e3",
+  "symbol": "ETH",
+  "ts": 1796332995.0,
+  "notional": 12009.61,
+  "fast_wallets": [
+   "2W6mQxdcRyj9xWBqHPXvSb5PFpPT3z6YcZD7ZJPi2yxj"
+  ]
+ },
+ "2VXeH2jSgGVmfBZRVX3VyymS7kfGNryBsLT9mQ5n3ZWuPnboBbfHipT2ZX4z7WVs8TV5H2mj8LNG7BaqpxkReHFn": {
+  "anchor_wallet": "CUJAyyFJrngLFHRcrqihND21gVNj926XDaJskT47T1e3",
+  "symbol": "ETH",
+  "ts": 1796300217.0,
+  "notional": 12005.17,
+  "fast_wallets": [
+   "9RSa7rTvFob5Hidd6EMQ5G5PeAEX9B1R5uE2uyTwPmn2",
+   "C2ceeUATMvWK5cwmqQcMvzjxzomHVm97SwZCmPMdAAB9"
+  ]
+ },
+ "2q7Gu1sKaGHTLLLE4UyjpMTUNvcggyawFz2RbUfhGwG4BDF5GNqhRGkmNux7ovoMANbez86Dr5Asnoih3fbbPfiG": {
+  "anchor_wallet": "CUJAyyFJrngLFHRcrqihND21gVNj926XDaJskT47T1e3",
+  "symbol": "SOL",
+  "ts": 1796321485.0,
+  "notional": 12000.45,
+  "fast_wallets": []
+ },
+ "61x35cUX18wxUiq1ZwR9jv7Exy88ago1Qa5EddSVJXVvZvx7AWKRnfFRbm1n3RywCq7mphXQYWhD1biMhYuyAThn": {
+  "anchor_wallet": "BP7sV1VFnbPMPyJX1tZNbXHbZkyLNFEaBWJhyMvkbxKz",
+  "symbol": "BTC",
+  "ts": 1796277512.0,
+  "notional": 130647.63,
+  "fast_wallets": [
+   "9RGvZQUiGScdDsvTGHdydvc14gjdqK7KWgCepJHnxSBL"
+  ]
+ },
+ "sxzaG6y1oHNaWrRN562MRiKUeMrgE4oThXFMuVveqGY2K2TD9CURgk25dhGHUQQNXgdWBWRe8qxHcV5Whkivu3C": {
+  "anchor_wallet": "BP7sV1VFnbPMPyJX1tZNbXHbZkyLNFEaBWJhyMvkbxKz",
+  "symbol": "BTC",
+  "ts": 1796340143.0,
+  "notional": 122380.33,
+  "fast_wallets": []
+ },
+ "5BXh1koUr4fAe8qWb8q5qZuWgKYEvLqpYmdJY3rPiR9stQrQmmtnwzR4sVCRCegycJhP9HeSW6LWdF6hS7mKW4iq": {
+  "anchor_wallet": "BP7sV1VFnbPMPyJX1tZNbXHbZkyLNFEaBWJhyMvkbxKz",
+  "symbol": "BTC",
+  "ts": 1796278130.0,
+  "notional": 91342.64,
+  "fast_wallets": []
+ },
+ "2zKUH2XVapCcbYbddLDmURiYH5ouWzBcVRadTtML3bU8aktYDkPwpgWtGg8RfA3dbVpVXk8chQyPcYtifyrkjNvo": {
+  "anchor_wallet": "J7cQBzPGC68ePJj2NCS6uQdg5t9yLmQp4zvNmsCZNbrH",
+  "symbol": "SOL",
+  "ts": 1796313592.0,
+  "notional": 202018.65,
+  "fast_wallets": [
+   "ExBBZcTFEL1CYXbF88C5mUMeT7y6PwSEMy6kRVnZUhwH",
+   "kkUbnzG1DZxyEHZ9uwMgcZAL1PC7R4xKCEyBjBX7JNX"
+  ]
+ },
+ "5jSHnqt3i4dDT8UgNKP6SQTwDFz3XE13CedpLZCTogyrvqxng5V4Pyx9M6j9V17bxpQp3qn9ou5DRAAfBvdQFKcv": {
+  "anchor_wallet": "J7cQBzPGC68ePJj2NCS6uQdg5t9yLmQp4zvNmsCZNbrH",
+  "symbol": "SOL",
+  "ts": 1796361275.0,
+  "notional": 16284.41,
+  "fast_wallets": []
+ },
+ "2ADEHWUB6ZFCchS8bZq8ruHJawSxQbvooNAsCJ9gZorCy9LdnLF2bshpe3FwtzGysefCGq2k5m7Paqbt4ySthECh": {
+  "anchor_wallet": "J7cQBzPGC68ePJj2NCS6uQdg5t9yLmQp4zvNmsCZNbrH",
+  "symbol": "SOL",
+  "ts": 1796361479.0,
+  "notional": 14830.64,
+  "fast_wallets": []
+ },
+ "4YJuz1oDQCMFTiF2EWKkWSTe5fsZpMCnuJ4bGmiDPf9EquhF2wgdLC17y8RxAVTqHL9Psk2BnbYMfQXgfzNsHae3": {
+  "anchor_wallet": "9yNuLDhv77v7yBzaePGgth9k1AErad8GN4EvjSm6czHR",
+  "symbol": "ETH",
+  "ts": 1796327537.0,
+  "notional": 22446.13,
+  "fast_wallets": []
+ },
+ "DXqqm6XwzeD9Go2hoeZtahtgN3SK666y5cxEmwTLKcW2AfJcDRVCekkKppSmDZvqshm3RvUbUWk17WPWBLx4Mws": {
+  "anchor_wallet": "9yNuLDhv77v7yBzaePGgth9k1AErad8GN4EvjSm6czHR",
+  "symbol": "ETH",
+  "ts": 1796327666.0,
+  "notional": 22352.0,
+  "fast_wallets": []
+ },
+ "2Ew3iRbXTiXVvgU2hMgP9KtPMZqf4jKH2irpkXVGj586KRTt4aSwTXRvtnANa4KUw5jfeiVFuSvyGLexYgQUsfM6": {
+  "anchor_wallet": "9yNuLDhv77v7yBzaePGgth9k1AErad8GN4EvjSm6czHR",
+  "symbol": "ETH",
+  "ts": 1796326823.0,
+  "notional": 20751.61,
+  "fast_wallets": []
+ },
+ "UNGpZTeyTzaJvTiGyhPTvzB6uck588kGyMb5toZRRubWYt7iZzodTJUqjesqJ3mvuh2oayzE8EencDsogAZcTM2": {
+  "anchor_wallet": "EibQ2VYpzj18qSdEBkmxWVzde7FzamTxVG9rZyY689Yj",
+  "symbol": "SOL",
+  "ts": 1796264270.0,
+  "notional": 17005.82,
+  "fast_wallets": []
+ },
+ "2NrrTzWNzMnB6b97BeW5V1H7uLMUhkAaWsegy8HiRKTWWym6Qo3JMZ3mBqVVSzvNjZEZ6s2MP6PRSBkSYSZwD1Jm": {
+  "anchor_wallet": "EibQ2VYpzj18qSdEBkmxWVzde7FzamTxVG9rZyY689Yj",
+  "symbol": "SOL",
+  "ts": 1796264160.0,
+  "notional": 17004.43,
+  "fast_wallets": [
+   "DuyJffWSmNtaauW2UDiULLUeT1J57UQWphUoZCwvvDdm"
+  ]
+ },
+ "oX5c25g1Y2FFZiE5kdtgZrm3YWPHPFdRjrDBmUYNE71Mv6gJF5Fs51nvNb57t3CBZeWF6dU4U1PijuMfVb8jc9H": {
+  "anchor_wallet": "EibQ2VYpzj18qSdEBkmxWVzde7FzamTxVG9rZyY689Yj",
+  "symbol": "ETH",
+  "ts": 1796264273.0,
+  "notional": 17002.42,
+  "fast_wallets": []
+ },
+ "2yiv8nUk5kYtjL5Ktod3EC9abPCCYhbdLRUhrGqcyz8GwJsQ6EfAspsH3FaUD5wDH2YTYe9LmSKSpZv4ppkb1jXE": {
+  "anchor_wallet": "3GxMX4iYC9suZmaRGDxpwK58GJTZJSNpKouZyiq8rNc8",
+  "symbol": "BTC",
+  "ts": 1796327687.0,
+  "notional": 24470.65,
+  "fast_wallets": []
+ },
+ "467Snqy5g42r3tf2NJxYryxwxaBqNY3EZN9FzjRjh5YNr8cpLCyQeXZbTZp7ncys3UopmwZGJGRnCwRBbwCMeCPJ": {
+  "anchor_wallet": "3GxMX4iYC9suZmaRGDxpwK58GJTZJSNpKouZyiq8rNc8",
+  "symbol": "ETH",
+  "ts": 1796326964.0,
+  "notional": 21672.08,
+  "fast_wallets": []
+ },
+ "2GkvePASgsA5jd9iEyt9CjSMseM9r2x7rPfDUE3FQ3ypA3eYfcHFD7t9aE3iafJiAxXdR4uPgaVFC3VU14q795K9": {
+  "anchor_wallet": "3GxMX4iYC9suZmaRGDxpwK58GJTZJSNpKouZyiq8rNc8",
+  "symbol": "BTC",
+  "ts": 1796327567.0,
+  "notional": 19688.96,
+  "fast_wallets": []
+ },
+ "2jn7bojJ6A77cubaaeDBB9MVA2wVidiSSFoxPdKP2nmygaBNtkctHe7fxAwQate3nyAgJj1t7yF75Rpwh28S9kCM": {
+  "anchor_wallet": "2tDGjwwYxcXq68MfAR374UNUyMbG4hGfy14EhMuwGEJR",
+  "symbol": "BTC",
+  "ts": 1796328671.0,
+  "notional": 81170.3,
+  "fast_wallets": []
+ },
+ "53vbJnmnhzMATUFK99UHLbFmArYm7J6acm8kJHFzhdXa2PuBwrwqayFC9LwDJXZ7MtehriQR4Cck1mQfEQ7C34jJ": {
+  "anchor_wallet": "2tDGjwwYxcXq68MfAR374UNUyMbG4hGfy14EhMuwGEJR",
+  "symbol": "BTC",
+  "ts": 1796299876.0,
+  "notional": 47050.85,
+  "fast_wallets": [
+   "FCuiuYXjwA4DNrBxmY1RA7ruqyyjdNiVVGaAkMEB8DaU",
+   "dXG71jw2a59ya42mdSi5JLMeihPgh6oWvafgZVu2iqG"
+  ]
+ },
+ "2yu8fiTMCY5LEPd3AQoJLFkcQBneQ9M8TxJVtuadfdHLgjVbZiHjHqK355GM1gVgrm8mMd46vh8QFp9SVu8jRB4q": {
+  "anchor_wallet": "2tDGjwwYxcXq68MfAR374UNUyMbG4hGfy14EhMuwGEJR",
+  "symbol": "BTC",
+  "ts": 1796299877.0,
+  "notional": 42539.64,
+  "fast_wallets": [
+   "FCuiuYXjwA4DNrBxmY1RA7ruqyyjdNiVVGaAkMEB8DaU",
+   "dXG71jw2a59ya42mdSi5JLMeihPgh6oWvafgZVu2iqG"
+  ]
+ },
+ "4jTPsot11qRKMrVAmuXpkBCQryjGgx8MhEFkjwZD4JMfyHwjmt7RihQVirptASd6B6XZm9mifBMj55Ls2R1kc593": {
+  "anchor_wallet": "DcZ7qnYyKyLx9jhgfidSpWW1aibFboerFBhKHcvxYjZp",
+  "symbol": "BTC",
+  "ts": 1796329680.0,
+  "notional": 84501.55,
+  "fast_wallets": []
+ },
+ "4tSPiPk3oMaVf3qbjRA2VZxgvFDuoN5DVPtaq8LPYZPR5XoTX5TmZkJNUpPVe5F8hdcoA4gCNsk3osQeQhu6pWKu": {
+  "anchor_wallet": "DcZ7qnYyKyLx9jhgfidSpWW1aibFboerFBhKHcvxYjZp",
+  "symbol": "BTC",
+  "ts": 1796305822.0,
+  "notional": 80836.45,
+  "fast_wallets": [
+   "9RGvZQUiGScdDsvTGHdydvc14gjdqK7KWgCepJHnxSBL",
+   "DLwkVqaTFqsWFqA3m2ptuMFibTcyx54AzKuF2P1gGcr7",
+   "Gotk7LFnfYmSpEUei9MD5Yoi6tpnSA5F3vqhvN8QKGZ3"
+  ]
+ },
+ "3E2nXYUubyRAoJbPmEFXG31qFkLDkXC6nS7MKnRySx4eFrMDry4Y8K229F4D3hSxUV954Lrv5AXCsnnkMWX8LTXp": {
+  "anchor_wallet": "DcZ7qnYyKyLx9jhgfidSpWW1aibFboerFBhKHcvxYjZp",
+  "symbol": "BTC",
+  "ts": 1796315089.0,
+  "notional": 77826.56,
+  "fast_wallets": []
+ }
+}

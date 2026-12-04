@@ -61,3 +61,4 @@ json.dump(out, open(os.path.join(BASE, "data", "bot_suspects.json"), "w"), inden
 print(f"anchors: {len(anchors)} | targeted fast-follower fills: {len(targets)} | newly resolved: {newly}")
 print("recurrence (wallet: fast events):", {w[:10]: n for w, n in c.most_common(8)})
 print("suspects >=3 events:", [(s['wallet'][:12], s['fast_events']) for s in out["suspected_copy_bots_min3"]])
+

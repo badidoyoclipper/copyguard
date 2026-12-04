@@ -70,38 +70,6 @@
           "anchor_notional": 16977.5
         }
       ]
-    },
-    {
-      "wallet": "FCuiuYXjwA4DNrBxmY1RA7ruqyyjdNiVVGaAkMEB8DaU",
-      "fast_events": 2,
-      "events": [
-        {
-          "anchor_wallet": "2tDGjwwYxcXq68MfAR374UNUyMbG4hGfy14EhMuwGEJR",
-          "symbol": "BTC",
-          "anchor_notional": 47050.85
-        },
-        {
-          "anchor_wallet": "2tDGjwwYxcXq68MfAR374UNUyMbG4hGfy14EhMuwGEJR",
-          "symbol": "BTC",
-          "anchor_notional": 42539.64
-        }
-      ]
-    },
-    {
-      "wallet": "dXG71jw2a59ya42mdSi5JLMeihPgh6oWvafgZVu2iqG",
-      "fast_events": 2,
-      "events": [
-        {
-          "anchor_wallet": "2tDGjwwYxcXq68MfAR374UNUyMbG4hGfy14EhMuwGEJR",
-          "symbol": "BTC",
-          "anchor_notional": 47050.85
-        },
-        {
-          "anchor_wallet": "2tDGjwwYxcXq68MfAR374UNUyMbG4hGfy14EhMuwGEJR",
-          "symbol": "BTC",
-          "anchor_notional": 42539.64
-        }
-      ]
     }
   ],
   "suspected_copy_bots_min3": [

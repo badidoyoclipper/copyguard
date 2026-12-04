@@ -197,3 +197,4 @@
 2026-12-05 05:38 WIB | COLLECTOR FAILED (exit 1): fetch_fills to Phoenix timed out in proxy CONNECT tunnel — curl check: Phoenix, Google and Helius all time out at 25s (proxy egress down, not Phoenix itself) | fills store at 33947 (+245 from 05:13 run retry) | botscan/dashboard/push not run this cycle; local commit 794c787 still unpushed
 2026-12-05 05:47 WIB — fills stored: 34215 (+268 new) | resolved this run: 57 | fills with wallet: 8826 | wallets: 48
 2026-12-05 05:59 WIB | fills stored: 34515 (+300 new) | resolved this run: 96 | fills with wallet: 8924 | wallets: 49
+2026-12-05 06:16 WIB — fills stored: 34815 (+300 new) | resolved this run: 73 | fills with wallet: 9018 | wallets: 49

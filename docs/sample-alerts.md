@@ -1,7 +1,7 @@
 🛡️ CopyGuard — 🔴 CROWDED leader on Phoenix Perps
 Wallet: <code>J7cQBzPGC68ePJj2NCS6uQdg5t9yLmQp4zvNmsCZNbrH</code>
 Crowding Score: 100/100 · Fast followers (+0..3s): 10
-Activity: 180 fills · $831,930 notional · most-crowded fill short $202,019
+Activity: 184 fills · $853,721 notional · most-crowded fill short $202,019
 Verdict: CROWDED - manual copy is late by construction
 Copying this wallet means entering after the swarm — on perps, that late entry carries leverage and liquidation risk. Read-only signal, not a buy/sell recommendation.
 
@@ -19,7 +19,7 @@ Copying this wallet means entering after the swarm — on perps, that late entry
 🛡️ CopyGuard — 🔴 CROWDED leader on Phoenix Perps
 Wallet: <code>1imt7zeK3mE17dvdfztuEDhfoCUwnK8RVcjRzxnXLba</code>
 Crowding Score: 100/100 · Fast followers (+0..3s): 9
-Activity: 145 fills · $362,718 notional · most-crowded fill short $7,001
+Activity: 146 fills · $363,539 notional · most-crowded fill short $7,001
 Verdict: CROWDED - manual copy is late by construction
 Copying this wallet means entering after the swarm — on perps, that late entry carries leverage and liquidation risk. Read-only signal, not a buy/sell recommendation.
 
@@ -28,7 +28,7 @@ Copying this wallet means entering after the swarm — on perps, that late entry
 🛡️ CopyGuard — 🔴 CROWDED leader on Phoenix Perps
 Wallet: <code>5XR3K2YFL3Cf1S5PtENqNxj7PLknhJ2By79BjUtgYUpm</code>
 Crowding Score: 100/100 · Fast followers (+0..3s): 9
-Activity: 88 fills · $113,905 notional · most-crowded fill long $1,788
+Activity: 89 fills · $115,228 notional · most-crowded fill long $1,788
 Verdict: CROWDED - manual copy is late by construction
 Copying this wallet means entering after the swarm — on perps, that late entry carries leverage and liquidation risk. Read-only signal, not a buy/sell recommendation.
 
@@ -91,7 +91,7 @@ Copying this wallet means entering after the swarm — on perps, that late entry
 🛡️ CopyGuard — 🔴 CROWDED leader on Phoenix Perps
 Wallet: <code>C2ceeUATMvWK5cwmqQcMvzjxzomHVm97SwZCmPMdAAB9</code>
 Crowding Score: 86/100 · Fast followers (+0..3s): 7
-Activity: 92 fills · $333,088 notional · most-crowded fill long $11,081
+Activity: 94 fills · $338,314 notional · most-crowded fill long $11,081
 Verdict: CROWDED - manual copy is late by construction
 Copying this wallet means entering after the swarm — on perps, that late entry carries leverage and liquidation risk. Read-only signal, not a buy/sell recommendation.
 
@@ -109,7 +109,7 @@ Copying this wallet means entering after the swarm — on perps, that late entry
 🛡️ CopyGuard — 🔴 CROWDED leader on Phoenix Perps
 Wallet: <code>HjWoAyZGTbPZz8NfdnB3dvYT8GACiPeVXt2nEb27Zj1e</code>
 Crowding Score: 72/100 · Fast followers (+0..3s): 6
-Activity: 374 fills · $5,100,150 notional · most-crowded fill short $306,848
+Activity: 375 fills · $5,100,967 notional · most-crowded fill short $306,848
 Verdict: CROWDED - manual copy is late by construction
 Copying this wallet means entering after the swarm — on perps, that late entry carries leverage and liquidation risk. Read-only signal, not a buy/sell recommendation.
 
@@ -118,7 +118,7 @@ Copying this wallet means entering after the swarm — on perps, that late entry
 🛡️ CopyGuard — 🔴 CROWDED leader on Phoenix Perps
 Wallet: <code>kkUbnzG1DZxyEHZ9uwMgcZAL1PC7R4xKCEyBjBX7JNX</code>
 Crowding Score: 72/100 · Fast followers (+0..3s): 6
-Activity: 547 fills · $1,467,178 notional · most-crowded fill short $59,927
+Activity: 551 fills · $1,470,986 notional · most-crowded fill short $59,927
 Verdict: CROWDED - manual copy is late by construction
 Copying this wallet means entering after the swarm — on perps, that late entry carries leverage and liquidation risk. Read-only signal, not a buy/sell recommendation.
 
@@ -154,7 +154,7 @@ Copying this wallet means entering after the swarm — on perps, that late entry
 🛡️ CopyGuard — 🟡 MODERATE leader on Phoenix Perps
 Wallet: <code>DcZ7qnYyKyLx9jhgfidSpWW1aibFboerFBhKHcvxYjZp</code>
 Crowding Score: 38/100 · Fast followers (+0..3s): 3
-Activity: 103 fills · $714,554 notional · most-crowded fill short $25,208
+Activity: 105 fills · $718,025 notional · most-crowded fill short $25,208
 Verdict: MODERATE - followers exist, check the penalty
 Copying this wallet means entering after the swarm — on perps, that late entry carries leverage and liquidation risk. Read-only signal, not a buy/sell recommendation.
 

@@ -2,10 +2,10 @@
   "wallets": [
     {
       "wallet": "H9xURRqqPLc7QNaRZPC4onpKbUdpXexEPcxkCQxFsYr7",
-      "fills": 1539,
-      "notional": 15221721.24,
-      "longs": 829,
-      "shorts": 710,
+      "fills": 1547,
+      "notional": 15400146.47,
+      "longs": 836,
+      "shorts": 711,
       "symbols": [
         "BTC",
         "ETH",
@@ -53,10 +53,10 @@
     },
     {
       "wallet": "HjWoAyZGTbPZz8NfdnB3dvYT8GACiPeVXt2nEb27Zj1e",
-      "fills": 404,
-      "notional": 5336089.57,
+      "fills": 407,
+      "notional": 5339297.55,
       "longs": 218,
-      "shorts": 186,
+      "shorts": 189,
       "symbols": [
         "BTC",
         "ETH",
@@ -155,9 +155,9 @@
     },
     {
       "wallet": "ExU9ZfbiX1Ma5nGy6adMipAV1pZ5TRuCypoP3LmyFdHn",
-      "fills": 213,
-      "notional": 3550614.63,
-      "longs": 120,
+      "fills": 214,
+      "notional": 3552337.2,
+      "longs": 121,
       "shorts": 93,
       "symbols": [
         "BTC",
@@ -304,9 +304,9 @@
     },
     {
       "wallet": "FuWL4WbMMA9Einm1tRLcmqKysEYShuL8VjfDvWM6M2bP",
-      "fills": 143,
-      "notional": 1473078.71,
-      "longs": 86,
+      "fills": 145,
+      "notional": 1474872.06,
+      "longs": 88,
       "shorts": 57,
       "symbols": [
         "BTC",
@@ -455,11 +455,12 @@
     },
     {
       "wallet": "J7cQBzPGC68ePJj2NCS6uQdg5t9yLmQp4zvNmsCZNbrH",
-      "fills": 201,
-      "notional": 951305.45,
+      "fills": 202,
+      "notional": 964300.95,
       "longs": 94,
-      "shorts": 107,
+      "shorts": 108,
       "symbols": [
+        "BTC",
         "SOL"
       ],
       "biggest_fill": {
@@ -1001,10 +1002,10 @@
     },
     {
       "wallet": "HpbhYSCXKZCnZbpiDj57KjBNkdkWtuqinuozXaKV4WDe",
-      "fills": 174,
-      "notional": 150317.02,
+      "fills": 176,
+      "notional": 152778.95,
       "longs": 95,
-      "shorts": 79,
+      "shorts": 81,
       "symbols": [
         "BTC",
         "SOL"
@@ -1046,10 +1047,10 @@
     },
     {
       "wallet": "5XR3K2YFL3Cf1S5PtENqNxj7PLknhJ2By79BjUtgYUpm",
-      "fills": 96,
-      "notional": 123442.92,
+      "fills": 98,
+      "notional": 126665.74,
       "longs": 53,
-      "shorts": 43,
+      "shorts": 45,
       "symbols": [
         "BTC"
       ],
@@ -2355,6 +2356,6 @@
       "fast_followers": 3
     }
   ],
-  "total_fills": 22783,
-  "resolved_fills": 6034
+  "total_fills": 22912,
+  "resolved_fills": 6053
 }

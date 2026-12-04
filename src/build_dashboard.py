@@ -34,10 +34,12 @@ crowded = [w for w in wallets if w["crowding_score"] >= 60]
 spot = crowded[0] if crowded else (wallets[0] if wallets else None)
 spot_html = ""
 if spot:
-    spot_html = (f"<div class='spot'><div><h3>🔴 CROWDED leader — live on Phoenix</h3>"
+    _sc = spot["crowding_score"]
+    _label = "🔴 CROWDED leader — live on Phoenix" if _sc >= 60 else ("🟡 MODERATE leader — closest to crowded right now" if _sc >= 30 else "Top tracked wallet — no CROWDED leader right now")
+    spot_html = (f"<div class='spot'><div><h3>{_label}</h3>"
                  f"<p class='mono'>{spot['wallet']}</p>"
                  f"<p>{spot['fills']} fills · ${spot['notional']:,.0f} notional · most-crowded fill {spot["biggest_fill"]["side"]} ${spot['biggest_fill']['notional']:,.0f}<br>"
-                 f"Fast followers (+0..3s): <b>{spot['fast_followers']}</b> — manual copy is late by construction.</p>{bars(spot)}</div>"
+                 f"Fast follower wallets (+0..3s): <b>{spot['fast_followers']}</b> distinct wallets.</p>{bars(spot)}</div>"
                  f"<div class='spot-score'>{badge(spot['crowding_score'])}<span>Crowding Score</span></div></div>")
 
 scan_cards = ""

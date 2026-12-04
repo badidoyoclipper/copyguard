@@ -11,7 +11,7 @@ that late entry comes with leverage and liquidation risk. Nobody measures the
 crowding before following.
 
 CopyGuard does. For any leader fill on Phoenix Perps it buckets same-direction
-fills at +0..1s / +1..3s / +3..10s / +10..30s, counts followers and their
+fills at +0..1s / +1..3s / +3..10s / +10..30s, counts distinct follower wallets and their
 notional, measures the direction-aware median price penalty followers paid,
 and outputs a Crowding Score (0–100) with a CLEAN / MODERATE / CROWDED verdict.
 Wallets that appear fast in ≥3 distinct events are flagged as suspected
@@ -29,6 +29,8 @@ perps fills.
 CopyGuard is read-only. It never trades, never custodies, and never tells you
 to copy anyone — it tells you what copying will cost. First real users: the
 MEMEBADI trading community.
+
+**Live results (4 Dec, after a counting correction — see below):** 24,732 Phoenix fills accumulated; 47 wallets tracked; top crowding score 48 (4 distinct fast wallets), 12 MODERATE, 0 CROWDED right now — crowding on perps is rarer than the raw fill count suggested, which is itself a finding. *Correction, 4 Dec:* the first scoring pass counted fills instead of distinct wallets, so one wallet firing 17 fills in 3s scored 100. The engine now counts distinct wallets, the same unit as the spot census — validation still ALL PASS.
 
 **Built during the hackathon:** Phoenix fills collector + wallet resolution,
 crowding engine (perps port), validation harness vs the Nov spot census,

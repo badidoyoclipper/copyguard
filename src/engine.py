@@ -23,7 +23,10 @@ CACHE_PATH = os.path.join(os.path.dirname(__file__), "..", "data", "wallet_cache
 BUCKETS = [("+0..1s", 0, 1), ("+1..3s", 1, 3), ("+3..10s", 3, 10), ("+10..30s", 10, 30)]
 
 def score_from_buckets(b):
-    fast = b["+0..1s"]["followers"] + b["+1..3s"]["followers"]
+    # Crowd size = DISTINCT wallets, not fills: one wallet firing 17 fills
+    # in 3s is a single actor, not a crowd (the spot census counted wallets).
+    fast = len(set(b["+0..1s"].get("wallets", [])) |
+               set(b["+1..3s"].get("wallets", [])))
     pen = b["+1..3s"]["median_penalty_pct"] or 0
     score = min(100.0, fast * 12 + max(0.0, pen) * 8)
     verdict = ("CROWDED - manual copy is late by construction" if score >= 60 else

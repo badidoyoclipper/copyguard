@@ -73,7 +73,8 @@ def main():
                       "biggest_fill": {"symbol": biggest["symbol"], "side": biggest["side"],
                                        "notional": round(biggest["notional"], 2)},
                       "crowding_score": crowd["crowding_score"], "verdict": crowd["verdict"], "buckets": crowd["buckets"],
-                      "fast_followers": crowd["buckets"]["+0..1s"]["followers"] + crowd["buckets"]["+1..3s"]["followers"]})
+                      "fast_followers": len(set(crowd["buckets"]["+0..1s"].get("wallets", [])) |
+                                              set(crowd["buckets"]["+1..3s"].get("wallets", [])))})
     stats.sort(key=lambda x: -x["notional"])
     json.dump({"wallets": stats, "total_fills": len(store),
                "resolved_fills": sum(1 for f in store.values() if f.get("wallet"))},

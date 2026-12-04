@@ -49,14 +49,14 @@
       "fast_events": 3,
       "events": [
         {
-          "anchor_wallet": "DcZ7qnYyKyLx9jhgfidSpWW1aibFboerFBhKHcvxYjZp",
-          "symbol": "BTC",
-          "anchor_notional": 80836.45
-        },
-        {
           "anchor_wallet": "BP7sV1VFnbPMPyJX1tZNbXHbZkyLNFEaBWJhyMvkbxKz",
           "symbol": "BTC",
           "anchor_notional": 130647.63
+        },
+        {
+          "anchor_wallet": "DcZ7qnYyKyLx9jhgfidSpWW1aibFboerFBhKHcvxYjZp",
+          "symbol": "BTC",
+          "anchor_notional": 80836.45
         },
         {
           "anchor_wallet": "2W6mQxdcRyj9xWBqHPXvSb5PFpPT3z6YcZD7ZJPi2yxj",
@@ -83,22 +83,6 @@
           "anchor_wallet": "2W6mQxdcRyj9xWBqHPXvSb5PFpPT3z6YcZD7ZJPi2yxj",
           "symbol": "SOL",
           "anchor_notional": 21031.34
-        }
-      ]
-    },
-    {
-      "wallet": "C2ceeUATMvWK5cwmqQcMvzjxzomHVm97SwZCmPMdAAB9",
-      "fast_events": 2,
-      "events": [
-        {
-          "anchor_wallet": "CUJAyyFJrngLFHRcrqihND21gVNj926XDaJskT47T1e3",
-          "symbol": "SOL",
-          "anchor_notional": 74584.04
-        },
-        {
-          "anchor_wallet": "CUJAyyFJrngLFHRcrqihND21gVNj926XDaJskT47T1e3",
-          "symbol": "ETH",
-          "anchor_notional": 12005.17
         }
       ]
     },
@@ -151,7 +135,7 @@
       ]
     },
     {
-      "wallet": "dXG71jw2a59ya42mdSi5JLMeihPgh6oWvafgZVu2iqG",
+      "wallet": "FCuiuYXjwA4DNrBxmY1RA7ruqyyjdNiVVGaAkMEB8DaU",
       "fast_events": 2,
       "events": [
         {
@@ -167,7 +151,7 @@
       ]
     },
     {
-      "wallet": "FCuiuYXjwA4DNrBxmY1RA7ruqyyjdNiVVGaAkMEB8DaU",
+      "wallet": "dXG71jw2a59ya42mdSi5JLMeihPgh6oWvafgZVu2iqG",
       "fast_events": 2,
       "events": [
         {
@@ -231,14 +215,14 @@
       "fast_events": 3,
       "events": [
         {
-          "anchor_wallet": "DcZ7qnYyKyLx9jhgfidSpWW1aibFboerFBhKHcvxYjZp",
-          "symbol": "BTC",
-          "anchor_notional": 80836.45
-        },
-        {
           "anchor_wallet": "BP7sV1VFnbPMPyJX1tZNbXHbZkyLNFEaBWJhyMvkbxKz",
           "symbol": "BTC",
           "anchor_notional": 130647.63
+        },
+        {
+          "anchor_wallet": "DcZ7qnYyKyLx9jhgfidSpWW1aibFboerFBhKHcvxYjZp",
+          "symbol": "BTC",
+          "anchor_notional": 80836.45
         },
         {
           "anchor_wallet": "2W6mQxdcRyj9xWBqHPXvSb5PFpPT3z6YcZD7ZJPi2yxj",

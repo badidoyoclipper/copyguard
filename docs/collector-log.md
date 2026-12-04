@@ -178,3 +178,4 @@
 2026-12-05 00:45 WIB | fills stored: 30549 (+111 new) | resolved this run: 16 | fills with wallet: 7874 | wallets: 48
 2026-12-05 01:00 WIB | fills stored: 30703 (+154 new) | resolved this run: 27 | fills with wallet: 7914 | wallets: 48 | botscan: 45 anchors, 16 targeted fast-follower fills
 2026-12-04 18:16:09 UTC — fills stored: 30987 (+284 new) | resolved this run: 74 | fills with wallet: 8021 | wallets: 48
+2026-12-05 01:31 WIB | fills stored: 31209 (+222 new) | resolved this run: 51 | fills with wallet: 8093 | wallets: 48 | botscan: 45 anchors, 16 targeted fast-follower fills, 0 newly resolved

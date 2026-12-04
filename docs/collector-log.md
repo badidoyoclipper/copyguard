@@ -111,3 +111,4 @@
 2026-12-04 07:58 WIB | FAILED — collector.py exit 1, Phoenix API fetch timed out (URLError), no new fills; botscan/dashboard/push not run; last good 07:45:41 WIB, fills 19906
 2026-12-04 08:17:29 WIB - fills stored: 20096 (+190 new) | resolved this run: 35 | fills with wallet: 5484 | wallets: 47
 2026-12-04 08:33:11 WIB - fills stored: 20201 (+105 new) | resolved this run: 34 | fills with wallet: 5526 | wallets: 47
+2026-12-04 08:45:31 WIB - fills stored: 20376 (+175 new) | resolved this run: 39 | fills with wallet: 5569 | wallets: 47

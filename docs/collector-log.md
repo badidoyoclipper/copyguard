@@ -171,3 +171,5 @@
 2026-12-04 23:00 WIB | fills stored: 29711 (+136 new) | resolved this run: 23 | fills with wallet: 7714 | wallets: 48
 2026-12-04 23:15 WIB | fills stored: 29817 (+106 new) | resolved this run: 12 | fills with wallet: 7729 | wallets: 48
 2026-12-04 23:28 WIB — fills stored: 29954 (+137 new) | resolved this run: 22 | fills with wallet: 7758 | wallets: 48
+2026-12-04 23:46 WIB | fills stored: 30079 (+125 new) | resolved this run: 21 | fills with wallet: 7784 | wallets: 48 | botscan: 45 anchors, 16 targeted fast-follower fills | commit f28149d pushed
+2026-12-05 00:01 WIB | fills stored: 30196 (+117 new) | resolved this run: 17 | fills with wallet: 7812 | wallets: 48 | botscan: 45 anchors, 16 targeted fast-follower fills

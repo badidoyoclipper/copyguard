@@ -2,10 +2,10 @@
   "wallets": [
     {
       "wallet": "H9xURRqqPLc7QNaRZPC4onpKbUdpXexEPcxkCQxFsYr7",
-      "fills": 1581,
-      "notional": 15563542.73,
-      "longs": 858,
-      "shorts": 723,
+      "fills": 1586,
+      "notional": 15574652.43,
+      "longs": 862,
+      "shorts": 724,
       "symbols": [
         "BTC",
         "ETH",
@@ -201,10 +201,10 @@
     },
     {
       "wallet": "kkUbnzG1DZxyEHZ9uwMgcZAL1PC7R4xKCEyBjBX7JNX",
-      "fills": 656,
-      "notional": 1853574.8,
-      "longs": 345,
-      "shorts": 311,
+      "fills": 663,
+      "notional": 1862647.19,
+      "longs": 351,
+      "shorts": 312,
       "symbols": [
         "BTC",
         "ETH",
@@ -404,10 +404,10 @@
     },
     {
       "wallet": "BP7sV1VFnbPMPyJX1tZNbXHbZkyLNFEaBWJhyMvkbxKz",
-      "fills": 151,
-      "notional": 1221845.35,
+      "fills": 155,
+      "notional": 1250069.9,
       "longs": 21,
-      "shorts": 130,
+      "shorts": 134,
       "symbols": [
         "BTC",
         "ETH",
@@ -455,10 +455,10 @@
     },
     {
       "wallet": "J7cQBzPGC68ePJj2NCS6uQdg5t9yLmQp4zvNmsCZNbrH",
-      "fills": 213,
-      "notional": 999132.72,
+      "fills": 214,
+      "notional": 1008272.22,
       "longs": 99,
-      "shorts": 114,
+      "shorts": 115,
       "symbols": [
         "BTC",
         "SOL"
@@ -778,10 +778,10 @@
     },
     {
       "wallet": "2W6mQxdcRyj9xWBqHPXvSb5PFpPT3z6YcZD7ZJPi2yxj",
-      "fills": 256,
-      "notional": 637533.75,
-      "longs": 112,
-      "shorts": 144,
+      "fills": 259,
+      "notional": 642030.16,
+      "longs": 113,
+      "shorts": 146,
       "symbols": [
         "BTC",
         "ETH",
@@ -891,9 +891,9 @@
     },
     {
       "wallet": "1imt7zeK3mE17dvdfztuEDhfoCUwnK8RVcjRzxnXLba",
-      "fills": 170,
-      "notional": 419615.03,
-      "longs": 77,
+      "fills": 174,
+      "notional": 425060.58,
+      "longs": 81,
       "shorts": 93,
       "symbols": [
         "BTC",
@@ -2356,6 +2356,6 @@
       "fast_followers": 0
     }
   ],
-  "total_fills": 23430,
-  "resolved_fills": 6180
+  "total_fills": 23614,
+  "resolved_fills": 6204
 }

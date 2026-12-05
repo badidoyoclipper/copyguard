@@ -262,3 +262,5 @@
 2026-12-05 21:44 WIB - fills stored: 45611 (+158 new) | resolved this run: 25 | fills with wallet: 11366 | wallets: 51
 2026-12-05 22:01 WIB — COLLECTOR FAILED: Phoenix API unreachable (perp-api.phoenix.trade), timeout on fetch_fills, 2 attempts; botscan/dashboard/push skipped; fills store unchanged at 45611
 2026-12-05 22:19 WIB — fills stored: 45895 (+284 new) | resolved this run: 28 | fills with wallet: 11408 | wallets: 51
+2026-12-05 22:32 WIB | fills stored: 46074 (+179 new) | resolved this run: 24 | fills with wallet: 11440 | wallets: 51
+2026-12-05 22:43 WIB | fills stored: 46283 (+209 new) | resolved this run: 39 | fills with wallet: 11503 | wallets: 51

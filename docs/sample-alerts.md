@@ -19,16 +19,7 @@ Copying this wallet means entering after the swarm — on perps, that late entry
 🛡️ CopyGuard — 🟡 MODERATE leader on Phoenix Perps
 Wallet: <code>J7cQBzPGC68ePJj2NCS6uQdg5t9yLmQp4zvNmsCZNbrH</code>
 Crowding Score: 48/100 · Fast followers (+0..3s): 4
-Activity: 606 fills · $3,025,775 notional · most-crowded fill short $16,978
-Verdict: MODERATE - followers exist, check the penalty
-Copying this wallet means entering after the swarm — on perps, that late entry carries leverage and liquidation risk. Read-only signal, not a buy/sell recommendation.
-
----
-
-🛡️ CopyGuard — 🟡 MODERATE leader on Phoenix Perps
-Wallet: <code>HdRUqAgZUqVDVPQJkYPiJApy9FmFEzuQNZ2V5sA1ZaxS</code>
-Crowding Score: 48/100 · Fast followers (+0..3s): 4
-Activity: 17 fills · $34,279 notional · most-crowded fill long $1,313
+Activity: 609 fills · $3,040,639 notional · most-crowded fill short $16,978
 Verdict: MODERATE - followers exist, check the penalty
 Copying this wallet means entering after the swarm — on perps, that late entry carries leverage and liquidation risk. Read-only signal, not a buy/sell recommendation.
 
@@ -92,6 +83,15 @@ Copying this wallet means entering after the swarm — on perps, that late entry
 Wallet: <code>ExBBZcTFEL1CYXbF88C5mUMeT7y6PwSEMy6kRVnZUhwH</code>
 Crowding Score: 36/100 · Fast followers (+0..3s): 3
 Activity: 60 fills · $50,322 notional · most-crowded fill short $1,951
+Verdict: MODERATE - followers exist, check the penalty
+Copying this wallet means entering after the swarm — on perps, that late entry carries leverage and liquidation risk. Read-only signal, not a buy/sell recommendation.
+
+---
+
+🛡️ CopyGuard — 🟡 MODERATE leader on Phoenix Perps
+Wallet: <code>HdRUqAgZUqVDVPQJkYPiJApy9FmFEzuQNZ2V5sA1ZaxS</code>
+Crowding Score: 36/100 · Fast followers (+0..3s): 3
+Activity: 18 fills · $42,711 notional · most-crowded fill long $6,057
 Verdict: MODERATE - followers exist, check the penalty
 Copying this wallet means entering after the swarm — on perps, that late entry carries leverage and liquidation risk. Read-only signal, not a buy/sell recommendation.
 

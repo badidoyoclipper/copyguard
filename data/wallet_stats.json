@@ -2,9 +2,9 @@
   "wallets": [
     {
       "wallet": "H9xURRqqPLc7QNaRZPC4onpKbUdpXexEPcxkCQxFsYr7",
-      "fills": 2906,
-      "notional": 28104863.24,
-      "longs": 1521,
+      "fills": 2908,
+      "notional": 28124709.93,
+      "longs": 1523,
       "shorts": 1385,
       "symbols": [
         "BTC",
@@ -109,10 +109,10 @@
     },
     {
       "wallet": "9RGvZQUiGScdDsvTGHdydvc14gjdqK7KWgCepJHnxSBL",
-      "fills": 699,
-      "notional": 9426260.12,
+      "fills": 701,
+      "notional": 9446093.42,
       "longs": 319,
-      "shorts": 380,
+      "shorts": 382,
       "symbols": [
         "BTC",
         "ETH",
@@ -2572,6 +2572,6 @@
       "fast_followers": 5
     }
   ],
-  "total_fills": 66672,
-  "resolved_fills": 13148
+  "total_fills": 66765,
+  "resolved_fills": 13152
 }

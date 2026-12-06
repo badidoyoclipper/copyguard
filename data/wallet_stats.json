@@ -55,10 +55,10 @@
     },
     {
       "wallet": "HjWoAyZGTbPZz8NfdnB3dvYT8GACiPeVXt2nEb27Zj1e",
-      "fills": 770,
-      "notional": 9859001.72,
+      "fills": 774,
+      "notional": 9890935.65,
       "longs": 436,
-      "shorts": 334,
+      "shorts": 338,
       "symbols": [
         "BTC",
         "ETH",
@@ -168,9 +168,9 @@
     },
     {
       "wallet": "ExU9ZfbiX1Ma5nGy6adMipAV1pZ5TRuCypoP3LmyFdHn",
-      "fills": 458,
-      "notional": 7108412.46,
-      "longs": 268,
+      "fills": 460,
+      "notional": 7122826.6,
+      "longs": 270,
       "shorts": 190,
       "symbols": [
         "BTC",
@@ -275,9 +275,9 @@
     },
     {
       "wallet": "FuWL4WbMMA9Einm1tRLcmqKysEYShuL8VjfDvWM6M2bP",
-      "fills": 354,
-      "notional": 4872630.31,
-      "longs": 201,
+      "fills": 360,
+      "notional": 4923510.41,
+      "longs": 207,
       "shorts": 153,
       "symbols": [
         "BTC",
@@ -431,10 +431,10 @@
     },
     {
       "wallet": "9yNuLDhv77v7yBzaePGgth9k1AErad8GN4EvjSm6czHR",
-      "fills": 413,
-      "notional": 3041595.68,
-      "longs": 151,
-      "shorts": 262,
+      "fills": 437,
+      "notional": 3180912.36,
+      "longs": 157,
+      "shorts": 280,
       "symbols": [
         "BTC",
         "ETH"
@@ -533,10 +533,10 @@
     },
     {
       "wallet": "DcZ7qnYyKyLx9jhgfidSpWW1aibFboerFBhKHcvxYjZp",
-      "fills": 259,
-      "notional": 2904773.37,
+      "fills": 263,
+      "notional": 2927326.4,
       "longs": 136,
-      "shorts": 123,
+      "shorts": 127,
       "symbols": [
         "BTC",
         "ETH",
@@ -586,9 +586,9 @@
     },
     {
       "wallet": "3GxMX4iYC9suZmaRGDxpwK58GJTZJSNpKouZyiq8rNc8",
-      "fills": 373,
-      "notional": 2777429.74,
-      "longs": 237,
+      "fills": 375,
+      "notional": 2789442.92,
+      "longs": 239,
       "shorts": 136,
       "symbols": [
         "BTC",
@@ -2572,6 +2572,6 @@
       "fast_followers": 5
     }
   ],
-  "total_fills": 65264,
-  "resolved_fills": 13040
+  "total_fills": 65424,
+  "resolved_fills": 13082
 }

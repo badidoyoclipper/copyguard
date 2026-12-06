@@ -1144,6 +1144,55 @@
       "fast_followers": 1
     },
     {
+      "wallet": "Gotk7LFnfYmSpEUei9MD5Yoi6tpnSA5F3vqhvN8QKGZ3",
+      "fills": 99,
+      "notional": 107514.34,
+      "longs": 45,
+      "shorts": 54,
+      "symbols": [
+        "BTC",
+        "SOL"
+      ],
+      "biggest_fill": {
+        "symbol": "BTC",
+        "side": "long",
+        "notional": 5418.0
+      },
+      "crowding_score": 12.0,
+      "verdict": "CLEAN - no fast follower swarm detected",
+      "buckets": {
+        "+0..1s": {
+          "followers": 5,
+          "wallets": [
+            "dXG71jw2a59ya42mdSi5JLMeihPgh6oWvafgZVu2iqG"
+          ],
+          "notional": 22275.72,
+          "median_penalty_pct": 0.0
+        },
+        "+1..3s": {
+          "followers": 4,
+          "wallets": [
+            "dXG71jw2a59ya42mdSi5JLMeihPgh6oWvafgZVu2iqG"
+          ],
+          "notional": 16981.77,
+          "median_penalty_pct": 0.0
+        },
+        "+3..10s": {
+          "followers": 1,
+          "wallets": [],
+          "notional": 25.81,
+          "median_penalty_pct": 0.048
+        },
+        "+10..30s": {
+          "followers": 1,
+          "wallets": [],
+          "notional": 5.17,
+          "median_penalty_pct": 0.114
+        }
+      },
+      "fast_followers": 1
+    },
+    {
       "wallet": "6VXbmCWzQDMv9CB7jGZzXdXb8bXEy3wtCWnqnnUbnGsn",
       "fills": 76,
       "notional": 101068.44,
@@ -1189,55 +1238,6 @@
         }
       },
       "fast_followers": 0
-    },
-    {
-      "wallet": "Gotk7LFnfYmSpEUei9MD5Yoi6tpnSA5F3vqhvN8QKGZ3",
-      "fills": 97,
-      "notional": 93508.84,
-      "longs": 45,
-      "shorts": 52,
-      "symbols": [
-        "BTC",
-        "SOL"
-      ],
-      "biggest_fill": {
-        "symbol": "BTC",
-        "side": "long",
-        "notional": 5418.0
-      },
-      "crowding_score": 12.0,
-      "verdict": "CLEAN - no fast follower swarm detected",
-      "buckets": {
-        "+0..1s": {
-          "followers": 5,
-          "wallets": [
-            "dXG71jw2a59ya42mdSi5JLMeihPgh6oWvafgZVu2iqG"
-          ],
-          "notional": 22275.72,
-          "median_penalty_pct": 0.0
-        },
-        "+1..3s": {
-          "followers": 4,
-          "wallets": [
-            "dXG71jw2a59ya42mdSi5JLMeihPgh6oWvafgZVu2iqG"
-          ],
-          "notional": 16981.77,
-          "median_penalty_pct": 0.0
-        },
-        "+3..10s": {
-          "followers": 1,
-          "wallets": [],
-          "notional": 25.81,
-          "median_penalty_pct": 0.048
-        },
-        "+10..30s": {
-          "followers": 1,
-          "wallets": [],
-          "notional": 5.17,
-          "median_penalty_pct": 0.114
-        }
-      },
-      "fast_followers": 1
     },
     {
       "wallet": "Bs3HWgctx8ga3RrbeWCP7tnb3YZV6azb53F1T5pug3Nq",
@@ -1433,6 +1433,51 @@
       "fast_followers": 2
     },
     {
+      "wallet": "DLwkVqaTFqsWFqA3m2ptuMFibTcyx54AzKuF2P1gGcr7",
+      "fills": 44,
+      "notional": 60412.86,
+      "longs": 20,
+      "shorts": 24,
+      "symbols": [
+        "BTC",
+        "SOL"
+      ],
+      "biggest_fill": {
+        "symbol": "SOL",
+        "side": "long",
+        "notional": 11644.47
+      },
+      "crowding_score": 0.0,
+      "verdict": "CLEAN - no fast follower swarm detected",
+      "buckets": {
+        "+0..1s": {
+          "followers": 0,
+          "wallets": [],
+          "notional": 0,
+          "median_penalty_pct": null
+        },
+        "+1..3s": {
+          "followers": 0,
+          "wallets": [],
+          "notional": 0,
+          "median_penalty_pct": null
+        },
+        "+3..10s": {
+          "followers": 0,
+          "wallets": [],
+          "notional": 0,
+          "median_penalty_pct": null
+        },
+        "+10..30s": {
+          "followers": 3,
+          "wallets": [],
+          "notional": 11364.35,
+          "median_penalty_pct": 0.004
+        }
+      },
+      "fast_followers": 0
+    },
+    {
       "wallet": "ExBBZcTFEL1CYXbF88C5mUMeT7y6PwSEMy6kRVnZUhwH",
       "fills": 60,
       "notional": 50322.07,
@@ -1527,51 +1572,6 @@
           "wallets": [],
           "notional": 162.29,
           "median_penalty_pct": 0.069
-        }
-      },
-      "fast_followers": 0
-    },
-    {
-      "wallet": "DLwkVqaTFqsWFqA3m2ptuMFibTcyx54AzKuF2P1gGcr7",
-      "fills": 42,
-      "notional": 48403.15,
-      "longs": 18,
-      "shorts": 24,
-      "symbols": [
-        "BTC",
-        "SOL"
-      ],
-      "biggest_fill": {
-        "symbol": "SOL",
-        "side": "long",
-        "notional": 7945.33
-      },
-      "crowding_score": 0.0,
-      "verdict": "CLEAN - no fast follower swarm detected",
-      "buckets": {
-        "+0..1s": {
-          "followers": 0,
-          "wallets": [],
-          "notional": 0,
-          "median_penalty_pct": null
-        },
-        "+1..3s": {
-          "followers": 0,
-          "wallets": [],
-          "notional": 0,
-          "median_penalty_pct": null
-        },
-        "+3..10s": {
-          "followers": 0,
-          "wallets": [],
-          "notional": 0,
-          "median_penalty_pct": null
-        },
-        "+10..30s": {
-          "followers": 0,
-          "wallets": [],
-          "notional": 0,
-          "median_penalty_pct": null
         }
       },
       "fast_followers": 0
@@ -2572,6 +2572,6 @@
       "fast_followers": 5
     }
   ],
-  "total_fills": 67523,
-  "resolved_fills": 13187
+  "total_fills": 67724,
+  "resolved_fills": 13191
 }

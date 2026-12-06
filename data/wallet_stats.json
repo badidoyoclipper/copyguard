@@ -275,10 +275,10 @@
     },
     {
       "wallet": "J7cQBzPGC68ePJj2NCS6uQdg5t9yLmQp4zvNmsCZNbrH",
-      "fills": 865,
-      "notional": 4285397.1,
+      "fills": 866,
+      "notional": 4291373.2,
       "longs": 434,
-      "shorts": 431,
+      "shorts": 432,
       "symbols": [
         "BTC",
         "SOL"
@@ -2516,6 +2516,6 @@
       "fast_followers": 5
     }
   ],
-  "total_fills": 57261,
-  "resolved_fills": 12404
+  "total_fills": 57386,
+  "resolved_fills": 12405
 }

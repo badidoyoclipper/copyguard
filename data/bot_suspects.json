@@ -1,6 +1,6 @@
 {
   "anchors_examined": 45,
-  "newly_resolved": 0,
+  "newly_resolved": 1,
   "suspects_min2": [
     {
       "wallet": "CUJAyyFJrngLFHRcrqihND21gVNj926XDaJskT47T1e3",
@@ -192,6 +192,22 @@
           "anchor_wallet": "J7cQBzPGC68ePJj2NCS6uQdg5t9yLmQp4zvNmsCZNbrH",
           "symbol": "SOL",
           "anchor_notional": 202018.65
+        }
+      ]
+    },
+    {
+      "wallet": "H9xURRqqPLc7QNaRZPC4onpKbUdpXexEPcxkCQxFsYr7",
+      "fast_events": 2,
+      "events": [
+        {
+          "anchor_wallet": "9RGvZQUiGScdDsvTGHdydvc14gjdqK7KWgCepJHnxSBL",
+          "symbol": "BTC",
+          "anchor_notional": 192701.12
+        },
+        {
+          "anchor_wallet": "9yNuLDhv77v7yBzaePGgth9k1AErad8GN4EvjSm6czHR",
+          "symbol": "BTC",
+          "anchor_notional": 23252.68
         }
       ]
     }

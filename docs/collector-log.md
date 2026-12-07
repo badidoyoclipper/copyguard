@@ -447,3 +447,4 @@
 2026-12-07 21:13 WIB — FAILED: collector exit 1 (Phoenix API unreachable; VM egress down — even example.com timed out, retry also failed). botscan/dashboard/push skipped. Last good fills: 77389 at 20:44 WIB.
 2026-12-07 14:29:45 WIB - fills stored: 77671 (+282 new) | resolved this run: 1 | fills with wallet: 13436 | wallets: 53
 2026-12-07 21:44 WIB — fills stored: 77919 (+248 new) | resolved this run: 10 | fills with wallet: 13454 | wallets: 53
+2026-12-07 22:04 WIB — fills stored: 78120 (+201 new) | resolved this run: 6 | fills with wallet: 13464 | wallets: 53

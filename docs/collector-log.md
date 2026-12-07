@@ -389,3 +389,4 @@
 2026-12-07 06:00 WIB | fills stored: 68696 (+164 new) | resolved this run: 8 | fills with wallet: 13231 | wallets: 52
 2026-12-07 06:15 WIB — fills stored: 68898 (+202 new) | resolved this run: 3 | fills with wallet: 13235 | wallets: 52
 2026-12-07 06:57 WIB — fills stored: 69149 (+251 new) | resolved this run: 2 | fills with wallet: 13238 | wallets: 52
+2026-12-07 07:46 WIB | fills stored: 69409 (+260 new) | resolved this run: see stats | fills with wallet: 13238 | wallets: 52 | MANUAL RECOVERY RUN — resolve.py fallback capped (Helius 0-hit no longer falls through to 300 sequential public RPC calls); chain completed in 39s, dashboard rebuilt + pushed (ad5f80f)

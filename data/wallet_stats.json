@@ -2,9 +2,9 @@
   "wallets": [
     {
       "wallet": "H9xURRqqPLc7QNaRZPC4onpKbUdpXexEPcxkCQxFsYr7",
-      "fills": 2931,
-      "notional": 28390689.87,
-      "longs": 1533,
+      "fills": 2935,
+      "notional": 28421736.33,
+      "longs": 1537,
       "shorts": 1398,
       "symbols": [
         "BTC",
@@ -2572,6 +2572,6 @@
       "fast_followers": 5
     }
   ],
-  "total_fills": 71045,
-  "resolved_fills": 13271
+  "total_fills": 71146,
+  "resolved_fills": 13275
 }

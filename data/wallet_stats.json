@@ -55,10 +55,10 @@
     },
     {
       "wallet": "9RGvZQUiGScdDsvTGHdydvc14gjdqK7KWgCepJHnxSBL",
-      "fills": 743,
-      "notional": 10642023.85,
+      "fills": 747,
+      "notional": 10779001.93,
       "longs": 341,
-      "shorts": 402,
+      "shorts": 406,
       "symbols": [
         "BTC",
         "ETH",
@@ -114,9 +114,9 @@
     },
     {
       "wallet": "HjWoAyZGTbPZz8NfdnB3dvYT8GACiPeVXt2nEb27Zj1e",
-      "fills": 807,
-      "notional": 10556140.79,
-      "longs": 448,
+      "fills": 809,
+      "notional": 10579898.55,
+      "longs": 450,
       "shorts": 359,
       "symbols": [
         "BTC",
@@ -321,9 +321,9 @@
     },
     {
       "wallet": "J7cQBzPGC68ePJj2NCS6uQdg5t9yLmQp4zvNmsCZNbrH",
-      "fills": 919,
-      "notional": 4709587.57,
-      "longs": 454,
+      "fills": 920,
+      "notional": 4721920.32,
+      "longs": 455,
       "shorts": 465,
       "symbols": [
         "BTC",
@@ -433,9 +433,9 @@
     },
     {
       "wallet": "G6sVaq9WCx49WtTS6Gei5EAXNGHqtE4Ejd3iwCfv556i",
-      "fills": 293,
-      "notional": 3363076.82,
-      "longs": 168,
+      "fills": 295,
+      "notional": 3426564.54,
+      "longs": 170,
       "shorts": 125,
       "symbols": [
         "BTC",
@@ -535,9 +535,9 @@
     },
     {
       "wallet": "DcZ7qnYyKyLx9jhgfidSpWW1aibFboerFBhKHcvxYjZp",
-      "fills": 269,
-      "notional": 2999951.33,
-      "longs": 139,
+      "fills": 271,
+      "notional": 3177922.29,
+      "longs": 141,
       "shorts": 130,
       "symbols": [
         "BTC",
@@ -799,10 +799,10 @@
     },
     {
       "wallet": "9RSa7rTvFob5Hidd6EMQ5G5PeAEX9B1R5uE2uyTwPmn2",
-      "fills": 504,
-      "notional": 2149044.6,
-      "longs": 237,
-      "shorts": 267,
+      "fills": 507,
+      "notional": 2196098.84,
+      "longs": 238,
+      "shorts": 269,
       "symbols": [
         "BTC",
         "ETH",
@@ -2620,6 +2620,6 @@
       "fast_followers": 5
     }
   ],
-  "total_fills": 76527,
-  "resolved_fills": 13377
+  "total_fills": 76716,
+  "resolved_fills": 13391
 }

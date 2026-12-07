@@ -390,3 +390,4 @@
 2026-12-07 06:15 WIB — fills stored: 68898 (+202 new) | resolved this run: 3 | fills with wallet: 13235 | wallets: 52
 2026-12-07 06:57 WIB — fills stored: 69149 (+251 new) | resolved this run: 2 | fills with wallet: 13238 | wallets: 52
 2026-12-07 07:46 WIB | fills stored: 69409 (+260 new) | resolved this run: see stats | fills with wallet: 13238 | wallets: 52 | MANUAL RECOVERY RUN — resolve.py fallback capped (Helius 0-hit no longer falls through to 300 sequential public RPC calls); chain completed in 39s, dashboard rebuilt + pushed (ad5f80f)
+2026-12-07 07:57 WIB | fills stored: 69481 (+72 new) | resolved this run: 0 | fills with wallet: 13238 | wallets: 52 | RECOVERY: scheduled 07:43 run imported pre-fix resolve.py (fix landed 07:46) and hung in public-RPC fallback — killed at ~12 min, re-ran full chain with fixed code in 35s, dashboard pushed (52aeba7); Helius helper healthy but returns null for the 50–84h-old top-pending sigs, so 0 newly resolved

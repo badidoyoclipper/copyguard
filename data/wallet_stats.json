@@ -641,10 +641,10 @@
     },
     {
       "wallet": "BP7sV1VFnbPMPyJX1tZNbXHbZkyLNFEaBWJhyMvkbxKz",
-      "fills": 341,
-      "notional": 2632141.21,
+      "fills": 343,
+      "notional": 2643436.71,
       "longs": 67,
-      "shorts": 274,
+      "shorts": 276,
       "symbols": [
         "BTC",
         "ETH",
@@ -2620,6 +2620,6 @@
       "fast_followers": 5
     }
   ],
-  "total_fills": 75254,
-  "resolved_fills": 13344
+  "total_fills": 75474,
+  "resolved_fills": 13346
 }

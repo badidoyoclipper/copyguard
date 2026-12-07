@@ -55,10 +55,10 @@
     },
     {
       "wallet": "HjWoAyZGTbPZz8NfdnB3dvYT8GACiPeVXt2nEb27Zj1e",
-      "fills": 801,
-      "notional": 10420367.35,
+      "fills": 803,
+      "notional": 10516802.57,
       "longs": 446,
-      "shorts": 355,
+      "shorts": 357,
       "symbols": [
         "BTC",
         "ETH",
@@ -2574,6 +2574,6 @@
       "fast_followers": 5
     }
   ],
-  "total_fills": 74156,
-  "resolved_fills": 13327
+  "total_fills": 74341,
+  "resolved_fills": 13329
 }

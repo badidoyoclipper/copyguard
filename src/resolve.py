@@ -69,6 +69,12 @@ def resolve_many(fills, cache, limit=20):
                     n += 1
             if n:
                 return n
+            # Helius ran but resolved nothing (e.g. transient outage):
+            # do NOT fall through to the public endpoints — that loop is
+            # up to 300 sequential RPC calls (~76s worst case each) and
+            # hangs the whole collector past its 900s window, losing the
+            # freshly fetched fills too. Retry next run instead (15 min).
+            return 0
         # fall through to public endpoints for anything Helius missed
     n = 0
     for i, f in enumerate(fills[:limit]):

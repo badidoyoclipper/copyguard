@@ -64,7 +64,7 @@ Copying this wallet means entering after the swarm — on perps, that late entry
 🛡️ CopyGuard — 🟡 MODERATE leader on Phoenix Perps
 Wallet: <code>BdHBxJjFrR8Ra6wQfp3P5VyinXm7u2EcJ1CRwtN38BBA</code>
 Crowding Score: 36/100 · Fast followers (+0..3s): 3
-Activity: 13 fills · $72,354 notional · most-crowded fill short $2,334
+Activity: 14 fills · $72,357 notional · most-crowded fill short $2,334
 Verdict: MODERATE - followers exist, check the penalty
 Copying this wallet means entering after the swarm — on perps, that late entry carries leverage and liquidation risk. Read-only signal, not a buy/sell recommendation.
 

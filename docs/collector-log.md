@@ -442,3 +442,7 @@
 2026-12-07 19:59:46 WIB | fills stored: 76889 (+173 new) | resolved this run: 5 | fills with wallet: 13401 | wallets: 53
 2026-12-07 20:14 WIB — fills stored: 77047 (+158 new) | resolved this run: 2 | fills with wallet: 13405 | wallets: 53
 2026-12-07 20:29:51 WIB — fills stored: 77225 (+178 new) | resolved this run: 7 | fills with wallet: 13417 | wallets: 53
+2026-12-07 20:44 WIB — fills stored: 77389 (+164 new) | resolved this run: ? (stdout lost in service restart; fills-with-wallet +17) | fills with wallet: 13434 | wallets: 53
+2026-12-07 20:58 WIB — FAILED: collector exit 1 (Phoenix API unreachable; VM egress down — even example.com timed out, 3 attempts). botscan/dashboard/push skipped. Last good fills: 77389 at 20:44 WIB.
+2026-12-07 21:13 WIB — FAILED: collector exit 1 (Phoenix API unreachable; VM egress down — even example.com timed out, retry also failed). botscan/dashboard/push skipped. Last good fills: 77389 at 20:44 WIB.
+2026-12-07 14:29:45 WIB - fills stored: 77671 (+282 new) | resolved this run: 1 | fills with wallet: 13436 | wallets: 53

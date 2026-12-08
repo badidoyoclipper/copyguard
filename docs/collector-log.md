@@ -536,3 +536,4 @@
 - 2026-12-08 19:28 WIB: fills stored: 90514 (+167 new) | resolved this run: 1 | fills with wallet: 13718 | wallets: 53 — collector OK, botscan + dashboard rebuilt, pushed ecffc8d
 - 2026-12-08 19:44:31 WIB — fills stored: 90687 (+173 new) | resolved this run: 0 | fills with wallet: 13718 | wallets: 53 — collector OK, botscan + dashboard rebuilt, pushed 499b618
 - 2026-12-08 20:05:51 WIB — fills stored: 90861 (+174 new) | resolved this run: 0 | fills with wallet: 13718 | wallets: 53 — collector OK on attempt 3 (attempts 1–2 proxy timeout), botscan + dashboard rebuilt, pushed 28a3792
+2026-12-08 20:15 WIB — fills stored: 90948 (+87 new) | resolved this run: 1 | fills with wallet: 13720 | wallets: 53

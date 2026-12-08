@@ -362,10 +362,10 @@
     },
     {
       "wallet": "G6sVaq9WCx49WtTS6Gei5EAXNGHqtE4Ejd3iwCfv556i",
-      "fills": 319,
-      "notional": 4300704.79,
+      "fills": 321,
+      "notional": 4405187.3,
       "longs": 174,
-      "shorts": 145,
+      "shorts": 147,
       "symbols": [
         "BTC",
         "ETH",
@@ -2608,6 +2608,6 @@
       "fast_followers": 5
     }
   ],
-  "total_fills": 91372,
-  "resolved_fills": 13727
+  "total_fills": 91494,
+  "resolved_fills": 13729
 }

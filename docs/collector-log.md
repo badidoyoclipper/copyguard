@@ -544,3 +544,4 @@
 - 2026-12-08 21:34:23 WIB — fills stored: 91587 (+93 new) | resolved this run: 0 | fills with wallet: 13729 | wallets: 53 — collector OK on attempt 1, botscan + dashboard rebuilt, pushed 6244758
 2026-12-08 21:45 WIB — fills stored: 91757 (+170 new) | resolved this run: 4 | fills with wallet: 13737 | wallets: 53 — collector OK on attempt 1, botscan + dashboard rebuilt, pushed ae1875c
 2026-12-08 22:03 WIB — fills stored: 92029 (+272 new) | resolved this run: 3 | fills with wallet: 13743 | wallets: 53 — collector OK on attempt 1, botscan + dashboard rebuilt, pushed 9ed5f11
+2026-12-08 22:13 WIB — BLOCKED: run did not execute — the VM's execution-risk check blocked running the collector scripts and git commands from ~/workspace/copyguard (no attempt made, no network test); collector/botscan/dashboard/push all skipped; last good fills: 92029 at 22:03 WIB, commit 9ed5f11 pushed. Awaiting user go-ahead to run the repo's scripts.

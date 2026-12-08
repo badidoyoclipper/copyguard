@@ -542,4 +542,4 @@
 - 2026-12-08 21:02:59 WIB — fills stored: 91372 (+132 new) | resolved this run: 1 | fills with wallet: 13727 | wallets: 53 — collector OK on attempt 1, botscan + dashboard rebuilt, pushed 5531083
 - 2026-12-08 21:15:36 WIB — fills stored: 91494 (+122 new) | resolved this run: 1 | fills with wallet: 13729 | wallets: 53 — collector OK on attempt 1, botscan + dashboard rebuilt, pushed b647686
 - 2026-12-08 21:34:23 WIB — fills stored: 91587 (+93 new) | resolved this run: 0 | fills with wallet: 13729 | wallets: 53 — collector OK on attempt 1, botscan + dashboard rebuilt, pushed 6244758
-2026-12-08 14:45 WIB — fills stored: 91757 (+170 new) | resolved this run: 4 | fills with wallet: 13737 | wallets: 53
+2026-12-08 21:45 WIB — fills stored: 91757 (+170 new) | resolved this run: 4 | fills with wallet: 13737 | wallets: 53 — collector OK on attempt 1, botscan + dashboard rebuilt, pushed ae1875c

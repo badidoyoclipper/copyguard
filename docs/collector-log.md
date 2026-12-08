@@ -551,3 +551,4 @@
 2026-12-08 23:08 WIB — fills stored: 92790 (+216 new) | resolved this run: 4 | fills with wallet: 13757 | wallets: 53 — collector OK on attempt 3 (attempts 1–2 Phoenix timeout, egress proxy stall), botscan + dashboard rebuilt, pushed 130774d
 2026-12-08 23:16 WIB — fills stored: 92923 (+133 new) | resolved this run: 3 | fills with wallet: 13763 | wallets: 53 — collector OK on attempt 1, botscan + dashboard rebuilt, pushed 956667d
 2026-12-08 23:30 WIB — fills stored: 93053 (+130 new) | resolved this run: 3 | fills with wallet: 13769 | wallets: 53
+- 2026-12-08 23:47 WIB — fills stored: 93235 (+182 new) | resolved this run: 2 | fills with wallet: 13773 | wallets: 53 — collector OK on attempt 2 (attempt 1 failed: disk quota on wallet_cache save, transient), botscan + dashboard rebuilt, pushed 431d02d

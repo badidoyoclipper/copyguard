@@ -519,3 +519,4 @@
 2026-12-08 15:14 WIB | fills stored: 88144 (+125 new) | resolved this run: 0 | fills with wallet: 13685 | wallets: 53
 2026-12-08 15:29 WIB | fills stored: 88354 (+210 new) | resolved this run: 0 | fills with wallet: 13685 | wallets: 53
 2026-12-08 15:44:37 WIB | fills stored: 88526 (+172 new) | resolved this run: 0 | fills with wallet: 13685 | wallets: 53
+2026-12-08 16:03 WIB — FAILED: collector exit non-zero (Phoenix fetch timed out, URLError) on 2 attempts; fills stored: 88526 (+0 new) | egress proxy stall — CONNECT tunnels to perp-api.phoenix.trade, google.com and github.com all hang, proxy accepts TCP but never answers; botscan/dashboard/alert not run, no commit/push

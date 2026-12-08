@@ -524,3 +524,4 @@
 2026-12-08 16:35:29 WIB | fills stored: 88789 (+263 new) | resolved this run: 1 | fills with wallet: 13687 | wallets: 53 | recovered on retry after Phoenix timeout on 1st attempt (3rd consecutive run to fail 1st attempt; egress now OK, Phoenix reachable again)
 2026-12-08 16:43:37 WIB | fills stored: 88906 (+117 new) | resolved this run: 3 | fills with wallet: 13692 | wallets: 53
 2026-12-08 17:00:23 WIB | fills stored: 89096 (+190 new) | resolved this run: 3 | fills with wallet: 13698 | wallets: 53
+- 2026-12-08 17:16 WIB — fills stored: 89234 (+118 new) | resolved this run: 3 | fills with wallet: 13704 | wallets: 53

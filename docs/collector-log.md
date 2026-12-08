@@ -532,7 +532,7 @@
 - 18:28 WIB: fills stored: 89914 (+180 new) | resolved this run: 0 | fills with wallet: 13714 | wallets: 53
 - 2026-12-08 18:44:34 WIB — fills stored: 90100 (+186 new) | resolved this run: 1 | fills with wallet: 13716 | wallets: 53
 - 2026-12-08 19:00:41 WIB — fills stored: 90202 (+102 new) | resolved this run: 0 | fills with wallet: 13716 | wallets: 53
-- 2026-12-08 19:14 WIB — fills stored: 90347 (+145 new) | resolved this run: 0 | fills with wallet: 13716 | wallets: 53 — collector + botscan + dashboard OK, pushed.
+- 2026-12-09 02:14 WIB — fills stored: 90347 (+145 new) | resolved this run: 0 | fills with wallet: 13716 | wallets: 53 — collector + botscan + dashboard OK, pushed.
 - 2026-12-08 19:28 WIB: fills stored: 90514 (+167 new) | resolved this run: 1 | fills with wallet: 13718 | wallets: 53 — collector OK, botscan + dashboard rebuilt, pushed ecffc8d
 - 2026-12-08 19:44:31 WIB — fills stored: 90687 (+173 new) | resolved this run: 0 | fills with wallet: 13718 | wallets: 53 — collector OK, botscan + dashboard rebuilt, pushed 499b618
 - 2026-12-08 20:05:51 WIB — fills stored: 90861 (+174 new) | resolved this run: 0 | fills with wallet: 13718 | wallets: 53 — collector OK on attempt 3 (attempts 1–2 proxy timeout), botscan + dashboard rebuilt, pushed 28a3792
@@ -561,3 +561,4 @@
 - 2026-12-09 01:29 WIB — fills stored: 94601 (+159 new) | resolved this run: 2 | fills with wallet: 13802 | wallets: 53 — collector OK on attempt 1, botscan + dashboard rebuilt, pushed 03bc9b5
 - 2026-12-09 01:44 WIB — fills stored: 94735 (+134 new) | resolved this run: 0 | fills with wallet: 13802 | wallets: 53 — collector OK on attempt 1, botscan + dashboard rebuilt, pushed 637c453
 - 2026-12-09 02:00 WIB — fills stored: 94847 (+112 new) | resolved this run: 1 | fills with wallet: 13804 | wallets: 53 — collector OK on attempt 1, botscan + dashboard rebuilt, pushed 73dba1a
+- 2026-12-09 02:14 WIB — fills stored: 94968 (+121 new) | resolved this run: 1 | fills with wallet: 13806 | wallets: 53 — collector OK on attempt 1, botscan + dashboard rebuilt, pushed 082846a

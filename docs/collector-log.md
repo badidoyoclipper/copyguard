@@ -485,3 +485,4 @@
 2026-12-08 06:28 WIB — fills stored: 83791 (+213 new) | resolved this run: 0 | fills with wallet: 13632 | wallets: 53
 2026-12-08 06:44 WIB — fills stored: 83971 (+180 new) | resolved this run: 0 | fills with wallet: 13632 | wallets: 53
 2026-12-08 07:06 WIB — COLLECTOR FAILED: Phoenix API unreachable (proxy CONNECT timeout, URLError in fetch_fills), 0 new fills; botscan/dashboard/alert OK on existing store (83,971 fills)
+2026-12-08 07:13 WIB — COLLECTOR FAILED: Phoenix API unreachable (proxy CONNECT timeout, URLError in fetch_fills), 0 new fills; retry also failed; all egress (example.com) timing out — general VM proxy stall, same as 07:06 run; fills store stuck at 83,971 (2nd consecutive run with 0 growth)

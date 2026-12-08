@@ -547,3 +547,4 @@
 2026-12-08 22:13 WIB — BLOCKED: run did not execute — the VM's execution-risk check blocked running the collector scripts and git commands from ~/workspace/copyguard (no attempt made, no network test); collector/botscan/dashboard/push all skipped; last good fills: 92029 at 22:03 WIB, commit 9ed5f11 pushed. Awaiting user go-ahead to run the repo's scripts.
 2026-12-08 22:19 WIB — MANUAL RECOVERY: run 22:13 diblokir runtime check (tidak ada kartu persetujuan tertunda; eksekusi langsung jalan normal) — rantai manual selesai, dashboard rebuilt, commit aa0dd8b ter-push
 2026-12-08 22:29 WIB — fills stored: 92434 (+161 new) | resolved this run: 0 | fills with wallet: 13747 | wallets: 53 — collector OK on attempt 1, botscan + dashboard rebuilt, pushed 948e9bb
+2026-12-08 22:43 WIB — fills stored: 92574 (+140 new) | resolved this run: 1 | fills with wallet: 13749 | wallets: 53 — collector OK on attempt 1, botscan + dashboard rebuilt, pushed d2331a8

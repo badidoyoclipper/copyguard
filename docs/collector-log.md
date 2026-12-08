@@ -568,4 +568,4 @@
 - 2026-12-09 03:15 WIB — fills stored: 95469 (+132 new) | resolved this run: 0 | fills with wallet: 13818 | wallets: 53 — collector OK on attempt 1, botscan + dashboard rebuilt, pushed 43277c2
 - 2026-12-09 03:29 WIB — fills stored: 95585 (+116 new) | resolved this run: 0 | fills with wallet: 13818 | wallets: 53 — collector OK on attempt 1, botscan + dashboard rebuilt, pushed 07ba9ac
 - 2026-12-09 03:44 WIB — fills stored: 95667 (+82 new) | resolved this run: 0 | fills with wallet: 13818 | wallets: 53 — collector OK on attempt 1, botscan + dashboard rebuilt, pushed e25dd02
-2026-12-09 04:03 WIB  fills stored: 95789 (+122 new) | resolved this run: 1 | fills with wallet: 13820 | wallets: 53
+ - 2026-12-09 04:03 WIB — fills stored: 95789 (+122 new) | resolved this run: 1 | fills with wallet: 13820 | wallets: 53 — collector OK after Phoenix timeout retry, botscan + dashboard rebuilt, pushed 640a602

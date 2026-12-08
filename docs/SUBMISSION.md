@@ -42,3 +42,11 @@ used as the validation anchor and research basis.
 - GitHub: https://github.com/badidoyoclipper/copyguard
 - Live demo: https://badidoyoclipper.github.io/copyguard/dashboard/
 - Video: <demo video URL — Day 6>
+
+---
+**SUBMITTED 9 Dec 2026 03:22 WIB** (38 min before the 04:00 WIB close), as @badidoyo, solo, via the user's laptop Chrome + MetaMask wallet link. Confirmation on site: "Project submitted — CopyGuard is in for Perps and Prediction Markets" + green "Submitted" badge on the project page.
+- Project page: https://hackathons.solana.com/hackathons/perps-and-prediction-markets/projects/ab6f3341-37c6-4ba3-b791-c24f51ec9c4b
+- Description submitted = this draft with the live-results paragraph updated to 9 Dec (95,337 fills, 53 wallets, CUJAyy CROWDED 62.2, H9x CLEAN 12).
+- Video fields left EMPTY by the user's decision (5 Dec plan was video-first; reversed 9 Dec 03:13 WIB under deadline pressure — submit with repo + demo only).
+- Bounty tracks: none selected (SPARK/PREDICT pm-AMM requires pm-AMM as a core part — does not fit; ORBITFLARE and HELIUS are infra offers).
+- Edits remain possible until submissions close 9 Dec 04:00 WIB.

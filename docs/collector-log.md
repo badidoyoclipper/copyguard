@@ -484,3 +484,4 @@
 2026-12-08 06:15 WIB — fills stored: 83578 (+150 new) | resolved this run: 2 | fills with wallet: 13632 | wallets: 53
 2026-12-08 06:28 WIB — fills stored: 83791 (+213 new) | resolved this run: 0 | fills with wallet: 13632 | wallets: 53
 2026-12-08 06:44 WIB — fills stored: 83971 (+180 new) | resolved this run: 0 | fills with wallet: 13632 | wallets: 53
+2026-12-08 07:06 WIB — COLLECTOR FAILED: Phoenix API unreachable (proxy CONNECT timeout, URLError in fetch_fills), 0 new fills; botscan/dashboard/alert OK on existing store (83,971 fills)
